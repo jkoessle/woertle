@@ -1,11 +1,14 @@
-
 repos:
-- repo: https://github.com/astral-sh/ruff-pre-commit
-  # Ruff version.
-  rev: v0.8.4
-  hooks:
-    # Run the linter.
-    - id: ruff
-    # Run the formatter.
-    - id: ruff-format
+  - repo: local
+    hooks:
+      - id: ruff
+        name: Ruff lint
+        language: system
+        entry: uv run --locked ruff check
+        types: [python]
+      - id: ruff-format
+        name: Ruff format
+        language: system
+        entry: uv run --locked ruff format --check
+        types: [python]
 

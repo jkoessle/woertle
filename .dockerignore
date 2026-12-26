@@ -1,0 +1,9 @@
+*
+!pyproject.toml
+!uv.lock
+!woertle/
+!woertle/**
+**/__pycache__/
+**/*.py[cod]
+**/.env*
+**/*.db*

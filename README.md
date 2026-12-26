@@ -1,91 +1,56 @@
-# wörtle
+# Wörtle
 
-This is a simple Wordle-inspired web application built using Python's Flask framework. The app selects a daily word for users to guess and provides feedback on their guesses, similar to the original Wordle game from New York Times. It includes server-side logic, a SQLite database, and a basic frontend for interacting with the game.
+Guess the five-letter German word in six tries. Ä, Ö, Ü and ß each count as
+one letter. Everyone gets the same puzzle until midnight in Europe/Berlin.
+After the game, read the German dictionary entry or share a spoiler-free result.
 
----
+No account is needed. An anonymous cookie links your browser to today's guesses
+on the server. Statistics and streaks stay in your browser. You can install
+Wörtle from supported browsers, but playing requires a connection to the server.
 
-## Features
-- Daily word selection stored in a SQLite database.
-- Five-character word guesses with feedback on correctness.
-- Server-client communication via a RESTful API.
-- Backend powered by Flask, with dependencies managed using Poetry.
+## Run locally
 
----
+From the repository root, use [uv](https://docs.astral.sh/uv/) with Python 3.12+:
 
-## Prerequisites
-
-1. **Python**: Install Python 3.12 or higher.
-2. **Poetry**: Install [Poetry](https://python-poetry.org/docs/) for dependency management
-3. **Docker (optional)**: To containerize and deploy the app.
-
----
-
-## Local Setup and Installation
-
-### 1. Clone the Repository
-```bash
-git clone https://github.com/jkoessle/woertle.git
-cd woertle
+```sh
+uv sync --locked
+uv run python -m woertle.app
 ```
 
-### 2. Install Dependencies
-Using Poetry:
-```bash
-poetry install
-```
+Open <http://localhost:8080>. The app creates its SQLite database and tables
+automatically. Words and assets are bundled; no external service is needed.
 
-### 3. Create a `.env` File
-Create a `.env` file in the root directory and add the following variables:
-```
-DATABASE=data/words.db # path to your local database
-WORD_LIST_PATH="path-to-your-wordlist" # only needed to set up the game locally
-LOG_LEVEL=INFO # optional, defaults to logging.info
-```
+Optional environment variables (or a `.env` file in the repository root):
 
-### 4. Initialize the Database
-Run the following to populate the SQLite database with words:
-```bash
-poetry run python -m app
-```
+- `DATABASE` — writable SQLite path, default `data/words.db`.
+- `WORD_LIST_PATH` — UTF-8 file of extra guesses, one five-letter word per line.
+  This does not change the daily answers.
 
-### 5. Start the Application
-Run the Flask development server:
-```bash
-poetry run python app.py
-```
+## Run with Docker
 
-Access the app in your browser at `http://localhost:5000`.
-
----
-
-## Running with Docker
-
-### 1. Build the Docker Image
-```bash
+```sh
 docker build -t woertle .
+docker run --rm -p 8080:8080 -v woertle-data:/app/data woertle
 ```
 
-### 2. Run the Docker Container
-```bash
-docker run -p 8080:8080 --env-file .env woertle
+Gunicorn serves the app on port 8080. The named volume preserves progress across
+restarts. If using a bind mount instead, make it writable by UID 10001.
+`GET /health` is the container health check.
+
+## Development
+
+Node.js 22 is only needed for JavaScript tests.
+
+```sh
+uv run --locked ruff check .
+uv run --locked ruff format --check .
+uv run --locked python -m unittest discover -s tests
+node --test tests/*.test.mjs
 ```
 
-Access the app in your browser at `http://localhost:8080`.
+## License and word source
 
----
-
-## How to Play
-1. Open the app in your browser.
-2. Guess the six-character daily word.
-3. Receive feedback on each guess:
-   - **Correct**: Letter is in the correct position.
-   - **Present**: Letter is in the word but in the wrong position.
-   - **Absent**: Letter is not in the word.
-4. You have six attempts to guess the word correctly.
-
----
-
-## License
-This project is open-source and available under the MIT License.
-
----
+The application is licensed under MIT. `woertle/data/guesses.csv` is based on
+[enz/german-wordlist](https://github.com/enz/german-wordlist/tree/1071d87d9535b57b80ec076c699f2578a28ee9dc)
+([CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)), filtered to
+five-letter words, normalized and manually edited.

@@ -1,389 +1,109 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="de">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>wörtle</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            text-align: center;
-            margin: 50px;
-            background-color: #121212;
-            color: white;
-        }
-
-        body.dark-mode {
-            background-color: #121212;
-            color: #ffffff;
-        }
-
-        .dark-mode .tile {
-            background-color: #333333;
-            color: #ffffff;
-        }
-
-        .dark-mode .key {
-            background-color: #444444;
-            color: #ffffff;
-        }
-
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(5, 40px);
-            grid-gap: 5px;
-            justify-content: center;
-            margin-top: 20px;
-        }
-
-        .tile {
-            width: 40px;
-            height: 40px;
-            line-height: 40px;
-            border: 2px solid gray;
-            text-align: center;
-            font-size: 20px;
-            text-transform: uppercase;
-            color: white;
-            background-color: black;
-        }
-
-        .tile.correct {
-            background-color: green;
-        }
-
-        .tile.present {
-            background-color: yellow;
-        }
-
-        .tile.absent {
-            background-color: gray;
-        }
-
-        .keyboard {
-            margin-top: 20px;
-        }
-
-        .key {
-            display: inline-block;
-            width: 30px;
-            height: 30px;
-            line-height: 30px;
-            margin: 2px;
-            text-align: center;
-            border: 1px solid gray;
-            cursor: pointer;
-        }
-
-        .key.correct {
-            background-color: green;
-        }
-
-        .key.present {
-            background-color: yellow;
-        }
-
-        .key.absent {
-            background-color: gray;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>wörtle – Das tägliche Worträtsel</title>
+  <meta name="description" content="Fünf Buchstaben, sechs Versuche. Entdecke jeden Tag ein neues deutsches Wort und seine Bedeutung. Kostenlos und ohne Anmeldung.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="wörtle – Das tägliche Worträtsel">
+  <meta property="og:description" content="Findest du das deutsche Wort des Tages in sechs Versuchen?">
+  <link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/static/icon-192.png">
+  <link rel="manifest" href="/static/manifest.webmanifest">
+  <link rel="preload" href="/static/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/style.css">
+  <script type="module" src="/static/app.js"></script>
 </head>
-
 <body>
-    <div class="grid" id="gameBoard">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="bars" viewBox="0 0 24 24"><rect x="3" y="10" width="5" height="11" rx="1"/><rect x="9.5" y="3" width="5" height="18" rx="1"/><rect x="16" y="7" width="5" height="14" rx="1"/></symbol>
+    <symbol id="send" viewBox="0 0 24 24"><path d="M12 15V3m-5 5 5-5 5 5M4 13v6q0 2 2 2h12q2 0 2-2v-6"/></symbol>
+    <symbol id="erase" viewBox="0 0 24 24"><path d="M9 5h11q2 0 2 2v10q0 2-2 2H9l-7-7zM12 9l6 6m-6 0 6-6"/></symbol>
+    <symbol id="return" viewBox="0 0 24 24"><path d="M21 5v8H4m6-6-6 6 6 6"/></symbol>
+  </svg>
+  {% macro icon(name) %}<svg class="icon" aria-hidden="true"><use href="#{{ name }}"/></svg>{% endmacro %}
+  {% macro close_button() %}<button class="circle close" aria-label="Schließen" data-close>{{ icon('close') }}</button>{% endmacro %}
+  <header>
+    <div class="toolbar">
+      <nav aria-label="Rätsel">
+        <button class="circle" data-open="guide" aria-label="Spielanleitung" title="Spielanleitung">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4"/><path d="M9.3 9a2.8 2.8 0 1 1 4.4 2.3q-1.7 1-1.7 2.1M12 17v-.2"/></svg>
+        </button>
+        <button class="circle" aria-label="Statistik" title="Statistik" data-open="statistics">{{ icon('bars') }}</button>
+      </nav>
+      <h1 aria-label="wörtle"><span aria-hidden="true">w<span class="umlaut">o</span>rtle</span></h1>
+      <nav aria-label="Darstellung">
+        <button class="circle" id="toggle-theme" aria-label="Dunkelmodus" aria-pressed="false">
+          <svg class="icon moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 14.2A9.1 9.1 0 0 1 9.8 3.2a9.1 9.1 0 1 0 11 11Z"/></svg>
+          <svg class="icon sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        </button>
+        <button class="circle" aria-label="Einstellungen" title="Einstellungen" data-open="settings">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m10 2-.7 2.3-2.1 1.2-2.4-.4-2 3.5 1.6 1.8v3.2l-1.6 1.8 2 3.5 2.4-.4 2.1 1.2.7 2.3h4l.7-2.3 2.1-1.2 2.4.4 2-3.5-1.6-1.8v-3.2l1.6-1.8-2-3.5-2.4.4-2.1-1.2L14 2z"/><circle cx="12" cy="12" r="3.5"/></svg>
+        </button>
+      </nav>
     </div>
-    <div class="keyboard" id="keyboard">
+  </header>
+  <main>
+    <div class="edition"><span id="number">Tagesrätsel</span><time id="date">Heute</time></div>
+    <section id="board" aria-label="Spielfeld, sechs Versuche mit je fünf Buchstaben"></section>
+    <span id="feedback" class="sr-only" role="status" aria-atomic="true"></span>
+    <div class="notice"><span id="message" role="status">Rätsel wird geladen …</span><button id="retry" hidden>Erneut versuchen</button></div>
+    <section id="keyboard" aria-label="Bildschirmtastatur" lang="de"></section>
+    <button class="primary" id="show-result" data-open="result" hidden>Ergebnis ansehen</button>
+    <noscript>Zum Spielen brauchst du JavaScript.</noscript>
+  </main>
+  <dialog id="guide" aria-labelledby="guide-title">
+    {{ close_button() }}
+    <h2 id="guide-title">So geht’s</h2>
+    <p>Finde das Wort des Tages in <b>sechs Versuchen</b>. Tippe ein deutsches Wort mit fünf Buchstaben und bestätige mit der Eingabetaste {{ icon('return') }}.</p>
+    <div class="example" aria-label="Beispiel: W richtig, O enthalten, L, K und E nicht enthalten">
+      <span class="tile correct">W</span><span class="tile present">O</span><span class="tile absent">L</span><span class="tile absent">K</span><span class="tile absent">E</span>
     </div>
-    <button id="resetButton" style="margin-top: 20px; padding: 10px; font-size: 16px;">Reset Game</button>
-    <label for="dark-mode-toggle">Dark Mode</label>
-    <input type="checkbox" id="dark-mode-toggle">
-    <div id="message"></div>
-    <script>
-        let attempts = 0;
-        let currentTile = 0;
-        let gameOver = false;
-
-        const maxAttempts = 6;
-        const wordLength = 5;
-        const gameBoard = document.getElementById('gameBoard');
-        const keyboard = document.getElementById('keyboard');
-        const message = document.getElementById('message');
-        const previousGuesses = new Set();
-
-        // Reset game state
-        document.getElementById('resetButton').addEventListener('click', () => {
-            // Clear localStorage
-            localStorage.removeItem('gameState');
-            attempts = 0;
-            gameOver = false;
-            previousGuesses.clear();
-
-            // Reload page
-            location.reload();
-        });
-
-        document.addEventListener('DOMContentLoaded', () => {
-            const darkModeToggle = document.getElementById('dark-mode-toggle');
-
-            // Load dark mode preference
-            if (localStorage.getItem('darkMode') === 'enabled') {
-                document.body.classList.add('dark-mode');
-                darkModeToggle.checked = true;
-            }
-
-            // Toggle dark mode
-            darkModeToggle.addEventListener('change', () => {
-                if (darkModeToggle.checked) {
-                    document.body.classList.add('dark-mode');
-                    localStorage.setItem('darkMode', 'enabled');
-                } else {
-                    document.body.classList.remove('dark-mode');
-                    localStorage.setItem('darkMode', 'disabled');
-                }
-            });
-        });
-
-
-        // Handle keydown events
-        document.addEventListener('keydown', function (event) {
-            if (gameOver) return;
-
-            const tiles = gameBoard.getElementsByClassName('tile');
-            if ((event.key >= 'a' && event.key <= 'z') || ['ä', 'ö', 'ü'].includes(event.key) && currentTile < (attempts + 1) * wordLength) {
-                tiles[currentTile].textContent = event.key.toUpperCase();
-                currentTile++;
-            } else if (event.key === 'ß' && currentTile < (attempts + 1) * wordLength) {
-                tiles[currentTile].textContent = 'ẞ';
-                currentTile++;
-            } else if (event.key === 'Backspace' && currentTile > attempts * wordLength) {
-                currentTile--;
-                tiles[currentTile].textContent = '';
-            } else if (event.key === 'Enter') {
-                const startIndex = attempts * wordLength;
-                const guess = Array.from(tiles)
-                    .slice(startIndex, startIndex + wordLength)
-                    .map(tile => tile.textContent)
-                    .join('');
-                if (guess.length === wordLength) {
-                    submitGuess(guess);
-                } else {
-                    message.textContent = 'Please complete your guess before submitting!';
-                }
-            }
-        });
-
-        function submitGuess(guess) {
-            if (guess.length !== wordLength) {
-                message.textContent = 'Please enter a 5-letter word.';
-                return;
-            }
-
-            if (previousGuesses.has(guess)) {
-                message.textContent = 'You already guessed that word!';
-                return;
-            }
-
-            previousGuesses.add(guess);
-
-            fetch('/guess', {
-                method: 'POST',
-                headers: {
-                    'Content-Type': 'application/json'
-                },
-                body: JSON.stringify({ guess, attempts })
-            })
-                .then(response => response.json())
-                .then(data => {
-                    if (data.error) {
-                        message.textContent = data.error;
-                        return;
-                    }
-
-                    else {
-
-                        // Update tiles and keyboard with feedback
-                        const startIndex = attempts * wordLength;
-                        data.feedback.forEach((status, i) => {
-                            const tile = gameBoard.children[startIndex + i];
-                            tile.textContent = guess[i];
-                            tile.classList.add(status);
-                            low_char = guess[i].toLowerCase();
-                            updateKeyboardKey(guess[i], status, data.correctCount[low_char] || 0, data.targetCount[low_char] || 0);
-                        });
-
-                        attempts++;
-                        saveGameState(guess, data.feedback, data.correctCount, data.targetCount);
-
-                        if (data.win) {
-                            message.textContent = '🎉 Congratulations! You guessed the word! 🎉';
-                            gameOver = true;
-                            return
-                        }
-
-                        if (data.game_over) {
-                            message.textContent = `Game over! The word was "${data.target_word}".`;
-                            gameOver = true;
-                            return
-                        }
-
-                        message.textContent = '';
-                    }
-                });
-        }
-
-        function updateKeyboardKey(letter, status, correctCount, targetCount) {
-            const key = document.getElementById(`key-${letter.toLowerCase()}`);
-            if (key) {
-                // Update key only if the new status has higher priority
-                if (status === 'correct' && correctCount >= targetCount) {
-                    key.classList.remove('present', 'absent');
-                    key.classList.add('correct');
-                } else if (status === 'correct' && correctCount < targetCount) {
-                    key.classList.remove('absent');
-                    key.classList.add('present');
-                } else if (status === 'present' && !key.classList.contains('correct')) {
-                    key.classList.remove('absent');
-                    key.classList.add('present');
-                } else if (status === 'absent' && !key.classList.contains('correct') && !key.classList.contains('present')) {
-                    key.classList.add('absent');
-                }
-            }
-        }
-
-        function saveGameState(guess, feedback, correctCount, targetCount) {
-
-            let currentGameState = JSON.parse(localStorage.getItem('gameState'));
-
-            if (!currentGameState) {
-                currentGameState = {
-                    date: new Date().toISOString().split('T')[0],
-                    attempts,
-                    guesses: [],
-                    feedback: [],
-                    correctCount,
-                    targetCount,
-                    gameOver,
-                    currentTile,
-                    win: false
-                };
-            }
-
-            // Add latest values to the state
-            currentGameState.guesses.push(guess);
-            currentGameState.feedback.push(feedback);
-            currentGameState.attempts = attempts;
-            currentGameState.currentTile = currentTile;
-            currentGameState.correctCount = correctCount;
-            currentGameState.targetCount = targetCount;
-
-            console.log('Saving game state:', currentGameState);
-
-            // Check if the player has won
-            if (feedback.every(status => status === "correct")) {
-                currentGameState.gameOver = true;
-                currentGameState.win = true;
-            }
-
-            if (attempts >= maxAttempts) {
-                currentGameState.gameOver = true;
-            }
-
-            localStorage.setItem('gameState', JSON.stringify(currentGameState));
-        }
-
-        document.addEventListener('DOMContentLoaded', () => {
-            console.log('Initializing game...');
-            resetDailyChallenge();
-
-            // Initialize game board
-            for (let i = 0; i < maxAttempts * wordLength; i++) {
-                const tile = document.createElement('div');
-                tile.classList.add('tile');
-                gameBoard.appendChild(tile);
-            }
-
-            // Initialize keyboard
-            const keys = 'abcdefghijklmnopqrstuvwxyzäöüß'.split('');
-            keys.forEach(key => {
-                const keyElement = document.createElement('div');
-                keyElement.classList.add('key');
-                keyElement.id = `key-${key}`;
-                // Special case for ß (using ẞ for uppercase)
-                if (key === 'ß') {
-                    keyElement.textContent = 'ẞ';
-                } else {
-                    keyElement.textContent = key.toUpperCase();
-                }
-                keyboard.appendChild(keyElement);
-            });
-
-            loadGameState();
-        });
-
-        function resetDailyChallenge() {
-            const savedState = JSON.parse(localStorage.getItem('gameState'));
-            const today = new Date().toISOString().split('T')[0];
-
-            if (!savedState || savedState.date !== today) {
-                console.log('Resetting daily challenge...');
-                localStorage.removeItem('gameState');
-            }
-        }
-
-        function loadGameState() {
-            const savedState = JSON.parse(localStorage.getItem('gameState'));
-            const today = new Date().toISOString().split('T')[0];
-
-            if (savedState && savedState.date === today) {
-                console.log('Restoring saved game state...');
-                attempts = savedState.attempts || 0;
-                gameOver = savedState.gameOver || false;
-                currentTile = savedState.currentTile || 0;
-
-                // Restore guesses and feedback to the game board
-                restoreGameBoard(savedState.guesses, savedState.feedback);
-
-                // Update the keyboard as well
-                savedState.guesses.forEach((guess, i) => {
-                    const feedback = savedState.feedback[i];
-                    guess.split('').forEach((letter,j) => {
-                        char = letter.toLowerCase();
-                        updateKeyboardKey(letter, feedback[j], savedState.correctCount[char] || 0, savedState.targetCount[char] || 0);
-                    });
-                });
-
-                if (gameOver) {
-                    message.textContent = savedState.win
-                        ? '🎉 Congratulations! You guessed the word! 🎉'
-                        : `Game over! The word was "${savedState.targetWord}".`;
-                }
-            } else {
-                console.log('No saved game state for today. Starting a new game...');
-                localStorage.removeItem('gameState');
-                currentTile = 0;
-                attempts = 0;
-                gameOver = false;
-            }
-        }
-
-
-        function restoreGameBoard(guesses, feedbackList) {
-            const tiles = Array.from(gameBoard.children);
-
-            guesses.forEach((guess, attemptIndex) => {
-                const startIndex = attemptIndex * wordLength;
-                const feedback = feedbackList[attemptIndex];
-
-                guess.split('').forEach((letter, i) => {
-                    const tile = tiles[startIndex + i];
-                    tile.textContent = letter.toUpperCase();
-                    tile.classList.add(feedback[i]);
-                });
-            });
-        }
-
-    </script>
+    <ul class="rules">
+      <li><span class="tile correct">W</span>Richtiger Buchstabe am richtigen Platz.</li>
+      <li><span class="tile present">O</span>Im Wort, aber an einem anderen Platz.</li>
+      <li><span class="tile absent">L</span>Nicht im Wort oder schon vergeben.</li>
+    </ul>
+    <details><summary>Was gilt für Umlaute und doppelte Buchstaben?</summary>
+      <p>Ä, Ö, Ü und ẞ zählen jeweils als ein Buchstabe. Schreibe sie nicht als AE, OE, UE oder SS. Bei Wiederholungen zählen zuerst die richtigen Plätze, danach die übrigen Treffer von links nach rechts.</p>
+    </details>
+    <p class="muted">Jeden Tag um Mitternacht (Berliner Zeit) gibt es ein neues Rätsel für alle.</p>
+    <button class="primary" data-close>Los geht’s</button>
+  </dialog>
+  <dialog id="settings" aria-labelledby="settings-title">
+    {{ close_button() }}
+    <h2 id="settings-title">Einstellungen</h2>
+    <label>Darstellung<select id="theme"><option value="system">System</option><option value="light">Hell</option><option value="dark">Dunkel</option></select></label>
+    <label>Mehr Kontrast &amp; Symbole<input id="contrast" type="checkbox" role="switch"></label>
+    <label>Bewegung reduzieren<input id="motion" type="checkbox" role="switch"></label>
+    <p class="muted">Ein anonymes Cookie verbindet diesen Browser mit deinen heutigen Versuchen. Frühere Versuche werden beim Tageswechsel auf dem Server bereinigt. Statistik und Einstellungen bleiben auf diesem Gerät.</p>
+  </dialog>
+  <dialog id="statistics" aria-labelledby="stats-title">
+    {{ close_button() }}
+    <h2 id="stats-title">Deine Statistik</h2>
+    <div class="metrics" id="metrics"></div>
+    <h3>Versuchsverteilung</h3>
+    <div id="distribution"></div>
+    <p class="muted" id="stats-note"></p>
+    <button class="primary" data-open="result" hidden>Heutiges Ergebnis</button>
+  </dialog>
+  <dialog id="result" aria-labelledby="result-title">
+    {{ close_button() }}
+    <div class="eyebrow" id="result-count"></div>
+    <h2 id="result-title"></h2>
+    <article>
+      <h3>Wort des Tages</h3>
+      <div id="noun"></div>
+      <p id="definition"></p>
+      <p id="example"></p>
+    </article>
+    <button class="stat-link" data-open="statistics">{{ icon('bars') }}<span id="summary"></span> ›</button>
+    <button id="share" class="primary">{{ icon('send') }}Ergebnis teilen</button>
+    <div id="share-status" role="status"></div>
+    <textarea id="copy" aria-label="Ergebnis zum Kopieren" readonly hidden></textarea>
+    <div class="next">Nächstes Wörtle in <time id="countdown"></time></div>
+  </dialog>
 </body>
-
 </html>
