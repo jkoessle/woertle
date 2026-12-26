@@ -1,0 +1,2970 @@
+[
+  {
+    "word": "abend",
+    "article": "der",
+    "plural": "Abende",
+    "definition": "Tageszeit zwischen Nachmittag und Nacht.",
+    "example": "Am Abend bringen wir die Stühle vom Balkon herein."
+  },
+  {
+    "word": "abtei",
+    "article": "die",
+    "plural": "Abteien",
+    "definition": "Kloster unter der Leitung eines Abtes oder einer Äbtissin.",
+    "example": "In der alten Abtei brauen die Mönche noch heute Bier."
+  },
+  {
+    "word": "achse",
+    "article": "die",
+    "plural": "Achsen",
+    "definition": "Gerade, um die sich ein Körper dreht.",
+    "example": "Der Kreisel dreht sich rasch um seine eigene Achse."
+  },
+  {
+    "word": "acker",
+    "article": "der",
+    "plural": "Äcker",
+    "definition": "Feld, auf dem Nutzpflanzen angebaut werden.",
+    "example": "Auf dem Acker hinter der Mühle wächst dieses Jahr Roggen."
+  },
+  {
+    "word": "adler",
+    "article": "der",
+    "plural": "Adler",
+    "definition": "Großer Greifvogel mit kräftigem Hakenschnabel.",
+    "example": "Hoch über dem Grat kreist ein Adler."
+  },
+  {
+    "word": "agave",
+    "article": "die",
+    "plural": "Agaven",
+    "definition": "Pflanze mit dicken, spitz zulaufenden Blättern in einer Rosette.",
+    "example": "Die Agave auf der Terrasse braucht nur selten Wasser."
+  },
+  {
+    "word": "aktie",
+    "article": "die",
+    "plural": "Aktien",
+    "definition": "Wertpapier, das einen Anteil an einem Unternehmen darstellt.",
+    "example": "Nach der Bekanntgabe der Gewinne stieg der Kurs der Aktie."
+  },
+  {
+    "word": "alarm",
+    "article": "der",
+    "plural": "Alarme",
+    "definition": "Signal, das vor einer Gefahr warnt.",
+    "example": "Der Rauch aus der Pfanne löste den Alarm aus."
+  },
+  {
+    "word": "album",
+    "article": "das",
+    "plural": "Alben",
+    "definition": "Buch zum Einkleben oder Einstecken von Bildern.",
+    "example": "Für die Urlaubsfotos haben wir ein eigenes Album angelegt."
+  },
+  {
+    "word": "alibi",
+    "article": "das",
+    "plural": "Alibis",
+    "definition": "Nachweis, dass jemand zur Tatzeit an einem anderen Ort war.",
+    "example": "Die Aufnahme aus dem Linienbus bestätigte sein Alibi."
+  },
+  {
+    "word": "allee",
+    "article": "die",
+    "plural": "Alleen",
+    "definition": "Straße oder Weg mit Baumreihen auf beiden Seiten.",
+    "example": "Eine Allee aus alten Linden führt zum Gutshof."
+  },
+  {
+    "word": "altar",
+    "article": "der",
+    "plural": "Altäre",
+    "definition": "Tisch oder erhöhter Aufbau für religiöse Handlungen.",
+    "example": "Zum Erntedankfest schmückten die Kinder den Altar mit Kürbissen."
+  },
+  {
+    "word": "amöbe",
+    "article": "die",
+    "plural": "Amöben",
+    "definition": "Einzeller, der seine Form verändert und sich mit Ausstülpungen fortbewegt.",
+    "example": "Unter dem Mikroskop sahen wir, wie die Amöbe ein Bakterium umschloss."
+  },
+  {
+    "word": "ampel",
+    "article": "die",
+    "plural": "Ampeln",
+    "definition": "Anlage, die den Verkehr mit farbigen Lichtern regelt.",
+    "example": "An der Ampel steigt der Radfahrer vom Sattel."
+  },
+  {
+    "word": "amsel",
+    "article": "die",
+    "plural": "Amseln",
+    "definition": "Heimischer Singvogel, dessen Männchen schwarz ist und einen gelben bis orangefarbenen Schnabel hat.",
+    "example": "Noch vor Sonnenaufgang singt eine Amsel auf dem Dach."
+  },
+  {
+    "word": "anbau",
+    "article": "der",
+    "plural": "Anbauten",
+    "definition": "Gebäudeteil, der an ein bestehendes Haus angefügt wird.",
+    "example": "Im neuen Anbau der Schule ist Platz für zwei Musikräume."
+  },
+  {
+    "word": "angel",
+    "article": "die",
+    "plural": "Angeln",
+    "definition": "Gerät zum Fischfang mit Schnur und Haken.",
+    "example": "Morgens sitzt mein Opa mit seiner Angel am See."
+  },
+  {
+    "word": "anker",
+    "article": "der",
+    "plural": "Anker",
+    "definition": "Schweres Gerät, das ein Schiff am Grund festhält.",
+    "example": "In der geschützten Bucht werfen wir den Anker aus."
+  },
+  {
+    "word": "anruf",
+    "article": "der",
+    "plural": "Anrufe",
+    "definition": "Versuch, jemanden telefonisch zu erreichen.",
+    "example": "Mitten in der Nacht weckte mich ein Anruf aus Kanada."
+  },
+  {
+    "word": "anzug",
+    "article": "der",
+    "plural": "Anzüge",
+    "definition": "Zusammengehörige Kleidung aus Jackett und Hose.",
+    "example": "Zur Hochzeit trug er einen dunkelblauen Anzug mit roter Fliege."
+  },
+  {
+    "word": "apfel",
+    "article": "der",
+    "plural": "Äpfel",
+    "definition": "Rundliche Frucht mit dünner Schale und einem Gehäuse für die Kerne.",
+    "example": "Nora schneidet den Apfel in acht Spalten."
+  },
+  {
+    "word": "arena",
+    "article": "die",
+    "plural": "Arenen",
+    "definition": "Veranstaltungsort mit Zuschauerplätzen rund um eine zentrale Fläche.",
+    "example": "Beim Einzug der Mannschaft bebte die ganze Arena."
+  },
+  {
+    "word": "armee",
+    "article": "die",
+    "plural": "Armeen",
+    "definition": "Gesamtheit der Streitkräfte eines Landes oder deren Landstreitkräfte.",
+    "example": "Nach dem Erdbeben schickte die Armee Hubschrauber ins Tal."
+  },
+  {
+    "word": "ärmel",
+    "article": "der",
+    "plural": "Ärmel",
+    "definition": "Teil eines Kleidungsstücks, der den Arm ganz oder teilweise bedeckt.",
+    "example": "Am linken Ärmel meiner Jacke fehlt ein Knopf."
+  },
+  {
+    "word": "assel",
+    "article": "die",
+    "plural": "Asseln",
+    "definition": "Kleines Krebstier mit flachem, gegliedertem Körper.",
+    "example": "Unter dem feuchten Blumentopf kroch eine graue Assel hervor."
+  },
+  {
+    "word": "atlas",
+    "article": "der",
+    "plural": "Atlanten",
+    "definition": "Sammlung von Landkarten, meist in Buchform.",
+    "example": "Im Atlas suchen wir die Quelle der Donau."
+  },
+  {
+    "word": "autor",
+    "article": "der",
+    "plural": "Autoren",
+    "definition": "Person, die ein literarisches oder sachliches Werk verfasst.",
+    "example": "Nach der Lesung signierte der Autor mein Buch."
+  },
+  {
+    "word": "backe",
+    "article": "die",
+    "plural": "Backen",
+    "definition": "Weicher Teil des Gesichts seitlich von Mund und Nase.",
+    "example": "Nach der Zahnoperation war meine rechte Backe ganz dick."
+  },
+  {
+    "word": "basar",
+    "article": "der",
+    "plural": "Basare",
+    "definition": "Markt mit Verkaufsständen für allerlei Waren.",
+    "example": "Beim Basar im Gemeindehaus verkaufen wir selbst gestrickte Socken."
+  },
+  {
+    "word": "bauch",
+    "article": "der",
+    "plural": "Bäuche",
+    "definition": "Körperbereich zwischen Brustkorb und Becken.",
+    "example": "Der Hund dreht sich auf den Rücken und lässt sich den Bauch kraulen."
+  },
+  {
+    "word": "beere",
+    "article": "die",
+    "plural": "Beeren",
+    "definition": "Kleine, meist saftige Frucht ohne harten Steinkern.",
+    "example": "Die letzte Beere am Strauch schnappte sich eine Amsel."
+  },
+  {
+    "word": "belag",
+    "article": "der",
+    "plural": "Beläge",
+    "definition": "Schicht, die eine Oberfläche bedeckt.",
+    "example": "Nach dem Winter hatte der Belag des Radwegs tiefe Risse."
+  },
+  {
+    "word": "beleg",
+    "article": "der",
+    "plural": "Belege",
+    "definition": "Schriftlicher Nachweis für eine Zahlung oder einen anderen Vorgang.",
+    "example": "Für die Reisekostenabrechnung brauche ich noch den Beleg vom Hotel."
+  },
+  {
+    "word": "beruf",
+    "article": "der",
+    "plural": "Berufe",
+    "definition": "Tätigkeit, mit der jemand seinen Lebensunterhalt verdient.",
+    "example": "In ihrem Beruf als Tischlerin arbeitet sie viel mit Eichenholz."
+  },
+  {
+    "word": "besen",
+    "article": "der",
+    "plural": "Besen",
+    "definition": "Gerät mit Stiel und Borsten zum Kehren.",
+    "example": "Mit dem Besen fegte ich die Scherben auf ein Kehrblech."
+  },
+  {
+    "word": "beule",
+    "article": "die",
+    "plural": "Beulen",
+    "definition": "Rundliche Schwellung, die oft nach einem Stoß entsteht.",
+    "example": "Vom Zusammenprall mit der Schranktür blieb eine dicke Beule auf der Stirn."
+  },
+  {
+    "word": "biber",
+    "article": "der",
+    "plural": "Biber",
+    "definition": "Großes Nagetier mit breitem, flachem Schwanz, das an Gewässern lebt.",
+    "example": "In der Dämmerung nagte ein Biber am Stamm der Weide."
+  },
+  {
+    "word": "biene",
+    "article": "die",
+    "plural": "Bienen",
+    "definition": "Insekt, das beim Sammeln von Pollen und Nektar Blüten bestäubt.",
+    "example": "An den Hinterbeinen der Biene klebt gelber Pollen."
+  },
+  {
+    "word": "birke",
+    "article": "die",
+    "plural": "Birken",
+    "definition": "Laubbaum, der oft an seiner weißen Rinde zu erkennen ist.",
+    "example": "Vor dem Küchenfenster wächst eine junge Birke."
+  },
+  {
+    "word": "birne",
+    "article": "die",
+    "plural": "Birnen",
+    "definition": "Saftige Frucht, die zum Stiel hin meist schmaler wird.",
+    "example": "Die reife Birne schmeckt besonders gut zu kräftigem Käse."
+  },
+  {
+    "word": "bitte",
+    "article": "die",
+    "plural": "Bitten",
+    "definition": "Freundlich geäußerter Wunsch, dass jemand etwas tut.",
+    "example": "Auf meine Bitte hin drehte der Nachbar die Musik leiser."
+  },
+  {
+    "word": "blase",
+    "article": "die",
+    "plural": "Blasen",
+    "definition": "Mit Flüssigkeit gefüllte Erhebung der Haut.",
+    "example": "Nach der Wanderung hatte ich eine Blase an der Ferse."
+  },
+  {
+    "word": "blatt",
+    "article": "das",
+    "plural": "Blätter",
+    "definition": "Meist flacher, grüner Teil einer Pflanze, der Licht aufnimmt.",
+    "example": "Auf einem Blatt der Kapuzinerkresse glitzert ein Wassertropfen."
+  },
+  {
+    "word": "blech",
+    "article": "das",
+    "plural": "Bleche",
+    "definition": "Dünne, flache Platte aus Metall.",
+    "example": "Der Regen trommelte auf das gewellte Blech des Schuppendachs."
+  },
+  {
+    "word": "blick",
+    "article": "der",
+    "plural": "Blicke",
+    "definition": "Kurzes oder gezieltes Hinsehen.",
+    "example": "Ein Blick auf die Uhr verrät mir, dass der Bus gleich kommt."
+  },
+  {
+    "word": "blitz",
+    "article": "der",
+    "plural": "Blitze",
+    "definition": "Helle Spur einer elektrischen Entladung bei einem Gewitter.",
+    "example": "Ein Blitz erhellt für einen Moment das ganze Tal."
+  },
+  {
+    "word": "block",
+    "article": "der",
+    "plural": "Blöcke",
+    "definition": "Stapel Papier, dessen Blätter an einer Seite zusammenhalten.",
+    "example": "Ich reiße ein kariertes Blatt vom Block ab."
+  },
+  {
+    "word": "blume",
+    "article": "die",
+    "plural": "Blumen",
+    "definition": "Pflanze, die wegen ihrer auffälligen Blüten geschätzt wird.",
+    "example": "Zwischen den Pflastersteinen wächst eine kleine gelbe Blume."
+  },
+  {
+    "word": "bluse",
+    "article": "die",
+    "plural": "Blusen",
+    "definition": "Leichtes Oberteil, oft mit Kragen und Knopfleiste.",
+    "example": "Am Ärmel meiner Bluse fehlt ein Knopf."
+  },
+  {
+    "word": "blüte",
+    "article": "die",
+    "plural": "Blüten",
+    "definition": "Teil einer Pflanze, aus dem sich nach der Befruchtung eine Frucht entwickeln kann.",
+    "example": "Eine Hummel krabbelt tief in die violette Blüte."
+  },
+  {
+    "word": "boden",
+    "article": "der",
+    "plural": "Böden",
+    "definition": "Fläche eines Raumes, auf der man steht und geht.",
+    "example": "Der frisch gewischte Boden glänzt im Morgenlicht."
+  },
+  {
+    "word": "bogen",
+    "article": "der",
+    "plural": "Bögen",
+    "definition": "Gerät, das mit einer gespannten Sehne Pfeile abschießt.",
+    "example": "Lea spannt den Bogen und zielt auf die rote Scheibe."
+  },
+  {
+    "word": "bohle",
+    "article": "die",
+    "plural": "Bohlen",
+    "definition": "Dickes, breites Brett aus Holz.",
+    "example": "Eine lose Bohle auf dem Steg wippte bei jedem Schritt."
+  },
+  {
+    "word": "bohne",
+    "article": "die",
+    "plural": "Bohnen",
+    "definition": "Samen einer Bohnenpflanze, der oft gekocht als Gemüse gegessen wird.",
+    "example": "Über Nacht ist die getrocknete Bohne im Wasser aufgequollen."
+  },
+  {
+    "word": "brand",
+    "article": "der",
+    "plural": "Brände",
+    "definition": "Feuer, das sich unkontrolliert ausbreitet.",
+    "example": "Die Feuerwehr löschte den Brand in der Scheune."
+  },
+  {
+    "word": "braue",
+    "article": "die",
+    "plural": "Brauen",
+    "definition": "Bogen aus kurzen Haaren über dem Auge.",
+    "example": "Als ich den Preis nannte, zog sie skeptisch eine Braue hoch."
+  },
+  {
+    "word": "brett",
+    "article": "das",
+    "plural": "Bretter",
+    "definition": "Langes, flaches Stück Holz.",
+    "example": "Für das Regal sägt Ella ein Brett auf die passende Länge."
+  },
+  {
+    "word": "brief",
+    "article": "der",
+    "plural": "Briefe",
+    "definition": "Schriftliche Nachricht an eine Person oder Einrichtung, oft per Post verschickt.",
+    "example": "Im Brief aus Wien steckt ein gepresstes Veilchen."
+  },
+  {
+    "word": "brise",
+    "article": "die",
+    "plural": "Brisen",
+    "definition": "Leichter, spürbarer Wind.",
+    "example": "Eine kühle Brise trägt den Duft von Salz ans Ufer."
+  },
+  {
+    "word": "bruch",
+    "article": "der",
+    "plural": "Brüche",
+    "definition": "Verletzung, bei der ein Knochen ganz oder teilweise durchtrennt ist.",
+    "example": "Auf dem Röntgenbild war der Bruch am Handgelenk deutlich zu sehen."
+  },
+  {
+    "word": "buche",
+    "article": "die",
+    "plural": "Buchen",
+    "definition": "Laubbaum mit meist glatter grauer Rinde und dreikantigen Früchten.",
+    "example": "Unter der Buche sammeln die Kinder Bucheckern."
+  },
+  {
+    "word": "bucht",
+    "article": "die",
+    "plural": "Buchten",
+    "definition": "Stelle, an der ein See oder Meer weit ins Land hineinreicht.",
+    "example": "Hinter dem Felsen liegt eine einsame Bucht mit feinem Sand."
+  },
+  {
+    "word": "bügel",
+    "article": "der",
+    "plural": "Bügel",
+    "definition": "Geformter Halter zum Aufhängen von Kleidung.",
+    "example": "Häng den Mantel bitte auf einen breiten Bügel."
+  },
+  {
+    "word": "bühne",
+    "article": "die",
+    "plural": "Bühnen",
+    "definition": "Fläche, auf der Menschen vor Publikum auftreten.",
+    "example": "Nach dem letzten Lied liegen Rosen auf der Bühne."
+  },
+  {
+    "word": "busch",
+    "article": "der",
+    "plural": "Büsche",
+    "definition": "Gehölz mit mehreren dicht beieinander wachsenden Trieben.",
+    "example": "Der Ball landete in einem dornigen Busch am Spielfeldrand."
+  },
+  {
+    "word": "büste",
+    "article": "die",
+    "plural": "Büsten",
+    "definition": "Plastische Darstellung eines Menschen vom Kopf bis zur Brust.",
+    "example": "Vor dem Theater steht eine bronzene Büste der Gründerin."
+  },
+  {
+    "word": "cello",
+    "article": "das",
+    "plural": "Cellos",
+    "definition": "Tief klingendes Streichinstrument, das man im Sitzen zwischen den Knien hält.",
+    "example": "Für die Probe nahm sie ihr Cello aus dem Koffer und spannte den Bogen."
+  },
+  {
+    "word": "comic",
+    "article": "der",
+    "plural": "Comics",
+    "definition": "Erzählung in einer Folge gezeichneter Bilder, oft mit Sprechblasen.",
+    "example": "Mein Bruder zeichnet einen Comic über einen sprechenden Kater."
+  },
+  {
+    "word": "dachs",
+    "article": "der",
+    "plural": "Dachse",
+    "definition": "Nachtaktives Säugetier mit schwarz-weiß gestreiftem Kopf, das in Erdbauten lebt.",
+    "example": "In der Dämmerung schnuppert ein Dachs am Waldrand."
+  },
+  {
+    "word": "dampf",
+    "article": "der",
+    "plural": "Dämpfe",
+    "definition": "Gasförmiger Stoff, der beim Verdunsten oder Sieden einer Flüssigkeit entsteht.",
+    "example": "Der heiße Dampf treibt die Turbine an."
+  },
+  {
+    "word": "datei",
+    "article": "die",
+    "plural": "Dateien",
+    "definition": "Unter einem Namen gespeicherte Einheit digitaler Daten.",
+    "example": "Die Datei mit den Urlaubsbildern ist zu groß für eine E-Mail."
+  },
+  {
+    "word": "datum",
+    "article": "das",
+    "plural": "Daten",
+    "definition": "Angabe eines bestimmten Tages mit Monat und Jahr.",
+    "example": "Auf der Einladung fehlt noch das Datum der Feier."
+  },
+  {
+    "word": "daune",
+    "article": "die",
+    "plural": "Daunen",
+    "definition": "Weiche, flauschige Feder unter dem äußeren Gefieder eines Vogels.",
+    "example": "Aus der offenen Naht des Kissens schwebte eine weiße Daune."
+  },
+  {
+    "word": "decke",
+    "article": "die",
+    "plural": "Decken",
+    "definition": "Großes Stück Stoff, mit dem man sich zudecken kann.",
+    "example": "Auf dem Sofa teilen sich die Zwillinge eine flauschige Decke."
+  },
+  {
+    "word": "deich",
+    "article": "der",
+    "plural": "Deiche",
+    "definition": "Langer Erdwall zum Schutz vor Hochwasser.",
+    "example": "Bei Sturmflut schlagen die Wellen bis an den Deich."
+  },
+  {
+    "word": "delle",
+    "article": "die",
+    "plural": "Dellen",
+    "definition": "Flache Vertiefung, die durch Druck oder einen Stoß entsteht.",
+    "example": "Der Hagel hinterließ eine Delle in der Motorhaube."
+  },
+  {
+    "word": "diele",
+    "article": "die",
+    "plural": "Dielen",
+    "definition": "Eingangsraum einer Wohnung, von dem aus man in andere Zimmer gelangt.",
+    "example": "In der Diele stehen drei Paar Gummistiefel."
+  },
+  {
+    "word": "dohle",
+    "article": "die",
+    "plural": "Dohlen",
+    "definition": "Kleiner Rabenvogel mit grauem Nacken und hellen Augen.",
+    "example": "Eine Dohle trug einen Zweig zum Kirchturm hinauf."
+  },
+  {
+    "word": "draht",
+    "article": "der",
+    "plural": "Drähte",
+    "definition": "Dünner, langer Strang aus Metall.",
+    "example": "Mit einem Stück Draht befestigt Opa das Schild am Zaun."
+  },
+  {
+    "word": "drama",
+    "article": "das",
+    "plural": "Dramen",
+    "definition": "Literarisches Werk, das eine Handlung vor allem durch Figurenrede darstellt.",
+    "example": "Die Theatergruppe führt ein Drama in drei Akten auf."
+  },
+  {
+    "word": "drüse",
+    "article": "die",
+    "plural": "Drüsen",
+    "definition": "Organ, das bestimmte Stoffe bildet und abgibt.",
+    "example": "Die kleine Drüse unter der Zunge produziert Speichel."
+  },
+  {
+    "word": "dübel",
+    "article": "der",
+    "plural": "Dübel",
+    "definition": "Einsatz, der einer Schraube in einem Bohrloch Halt gibt.",
+    "example": "Für das schwere Regal brauche ich einen längeren Dübel."
+  },
+  {
+    "word": "duell",
+    "article": "das",
+    "plural": "Duelle",
+    "definition": "Direkter Wettkampf zwischen zwei Gegnern.",
+    "example": "Auf der Zielgeraden lieferten sich die beiden Sprinter ein spannendes Duell."
+  },
+  {
+    "word": "ebene",
+    "article": "die",
+    "plural": "Ebenen",
+    "definition": "Weite Landschaft ohne größere Höhenunterschiede.",
+    "example": "Vom Pass aus sahen wir den Fluss durch die Ebene ziehen."
+  },
+  {
+    "word": "echse",
+    "article": "die",
+    "plural": "Echsen",
+    "definition": "Reptil mit Schuppenhaut, meist vier Beinen und langem Schwanz.",
+    "example": "Eine kleine Echse sonnte sich auf der warmen Steinmauer."
+  },
+  {
+    "word": "eiche",
+    "article": "die",
+    "plural": "Eichen",
+    "definition": "Laubbaum mit Eicheln als Früchten und oft tief gelappten Blättern.",
+    "example": "In der alten Eiche am Dorfplatz nistet ein Specht."
+  },
+  {
+    "word": "eimer",
+    "article": "der",
+    "plural": "Eimer",
+    "definition": "Offenes Gefäß mit Henkel zum Tragen von Wasser oder anderen Dingen.",
+    "example": "Ein roter Eimer steht unter der tropfenden Dachrinne."
+  },
+  {
+    "word": "engel",
+    "article": "der",
+    "plural": "Engel",
+    "definition": "Himmlisches Wesen, das in vielen Religionen als Bote Gottes gilt.",
+    "example": "Auf der Spitze des Weihnachtsbaums saß ein Engel aus Stroh."
+  },
+  {
+    "word": "enkel",
+    "article": "der",
+    "plural": "Enkel",
+    "definition": "Sohn des eigenen Sohnes oder der eigenen Tochter.",
+    "example": "Jeden Mittwoch holt sie ihren Enkel vom Kindergarten ab."
+  },
+  {
+    "word": "erbse",
+    "article": "die",
+    "plural": "Erbsen",
+    "definition": "Kleiner, runder, meist grüner Samen aus einer länglichen Hülse.",
+    "example": "Eine Erbse rollt vom Teller auf den Tisch."
+  },
+  {
+    "word": "erker",
+    "article": "der",
+    "plural": "Erker",
+    "definition": "Geschlossener Vorbau mit Fenstern, der aus der Fassade herausragt.",
+    "example": "Im Erker steht ein Lesesessel mit Blick auf den Marktplatz."
+  },
+  {
+    "word": "ernte",
+    "article": "die",
+    "plural": "Ernten",
+    "definition": "Gesamtheit der reifen Feld- oder Gartenfrüchte, die man einbringt.",
+    "example": "Der späte Frost vernichtete fast die gesamte Ernte der Obstbauern."
+  },
+  {
+    "word": "erpel",
+    "article": "der",
+    "plural": "Erpel",
+    "definition": "Männliche Ente.",
+    "example": "Am Teich putzte ein Erpel sein schillerndes Gefieder."
+  },
+  {
+    "word": "esche",
+    "article": "die",
+    "plural": "Eschen",
+    "definition": "Laubbaum mit gefiederten Blättern und geflügelten Früchten.",
+    "example": "Die alte Esche am Bach trägt schon schwarze Knospen."
+  },
+  {
+    "word": "etage",
+    "article": "die",
+    "plural": "Etagen",
+    "definition": "Stockwerk eines Gebäudes.",
+    "example": "Die Kinderarztpraxis liegt in der dritten Etage direkt neben dem Aufzug."
+  },
+  {
+    "word": "fabel",
+    "article": "die",
+    "plural": "Fabeln",
+    "definition": "Kurze lehrreiche Erzählung, in der oft Tiere wie Menschen handeln.",
+    "example": "In der Fabel überlistet ein Fuchs einen eitlen Raben."
+  },
+  {
+    "word": "faden",
+    "article": "der",
+    "plural": "Fäden",
+    "definition": "Dünnes, langes Gebilde aus versponnenen Fasern.",
+    "example": "Ich bekomme den roten Faden nicht durch das winzige Nadelöhr."
+  },
+  {
+    "word": "fahne",
+    "article": "die",
+    "plural": "Fahnen",
+    "definition": "Stück Stoff mit Farben oder Zeichen, das an einer Stange befestigt ist.",
+    "example": "Am Strand warnte eine rote Fahne vor der starken Strömung."
+  },
+  {
+    "word": "fähre",
+    "article": "die",
+    "plural": "Fähren",
+    "definition": "Schiff, das Personen oder Fahrzeuge zwischen festen Anlegestellen befördert.",
+    "example": "Die letzte Fähre zur Insel legt um acht Uhr ab."
+  },
+  {
+    "word": "falke",
+    "article": "der",
+    "plural": "Falken",
+    "definition": "Greifvogel mit spitzen Flügeln und scharfem Blick.",
+    "example": "Über dem Acker steht ein Falke fast reglos in der Luft."
+  },
+  {
+    "word": "falle",
+    "article": "die",
+    "plural": "Fallen",
+    "definition": "Vorrichtung, mit der man ein Tier fängt.",
+    "example": "Wir locken die Maus mit Erdnussbutter in die Falle."
+  },
+  {
+    "word": "falte",
+    "article": "die",
+    "plural": "Falten",
+    "definition": "Schmale Vertiefung oder Knick in Haut, Stoff oder Papier.",
+    "example": "Selbst mit viel Dampf bekam ich die letzte Falte nicht aus dem Hemd."
+  },
+  {
+    "word": "farbe",
+    "article": "die",
+    "plural": "Farben",
+    "definition": "Eigenschaft, die wir mit den Augen etwa als Rot, Blau oder Gelb wahrnehmen.",
+    "example": "Im Herbst wechselt das Laub seine Farbe."
+  },
+  {
+    "word": "faser",
+    "article": "die",
+    "plural": "Fasern",
+    "definition": "Sehr feiner, länglicher Bestandteil eines Materials.",
+    "example": "An der rauen Tischkante blieb eine blaue Faser meines Pullovers hängen."
+  },
+  {
+    "word": "faust",
+    "article": "die",
+    "plural": "Fäuste",
+    "definition": "Hand mit fest eingerollten Fingern.",
+    "example": "In seiner geschlossenen Faust verbirgt Ben eine Murmel."
+  },
+  {
+    "word": "feder",
+    "article": "die",
+    "plural": "Federn",
+    "definition": "Leichter Teil des Gefieders eines Vogels, meist mit einem festen Kiel in der Mitte.",
+    "example": "Auf dem Waldweg liegt eine blau gestreifte Feder vom Eichelhäher."
+  },
+  {
+    "word": "feier",
+    "article": "die",
+    "plural": "Feiern",
+    "definition": "Festliches Beisammensein zu einem besonderen Anlass.",
+    "example": "Zur Feier ihres achtzigsten Geburtstags lud Oma das ganze Dorf ein."
+  },
+  {
+    "word": "feige",
+    "article": "die",
+    "plural": "Feigen",
+    "definition": "Süße, birnenförmige Frucht mit vielen kleinen Kernen.",
+    "example": "Ich schnitt die reife Feige in Viertel und servierte sie mit Ziegenkäse."
+  },
+  {
+    "word": "feile",
+    "article": "die",
+    "plural": "Feilen",
+    "definition": "Werkzeug mit rauer Fläche zum Glätten und Formen von Werkstücken.",
+    "example": "Mit der Feile rundete er die scharfen Kanten des Blechs ab."
+  },
+  {
+    "word": "felge",
+    "article": "die",
+    "plural": "Felgen",
+    "definition": "Äußerer Ring eines Rades, der den Reifen trägt.",
+    "example": "Beim Einparken zerkratzte ich die Felge am Bordstein."
+  },
+  {
+    "word": "ferse",
+    "article": "die",
+    "plural": "Fersen",
+    "definition": "Hinterster Teil des menschlichen Fußes.",
+    "example": "Der neue Schuh scheuert an der rechten Ferse."
+  },
+  {
+    "word": "feuer",
+    "article": "das",
+    "plural": "Feuer",
+    "definition": "Vorgang, bei dem etwas brennt und dabei Wärme und Licht abgibt.",
+    "example": "Wir rösten Stockbrot über dem offenen Feuer."
+  },
+  {
+    "word": "figur",
+    "article": "die",
+    "plural": "Figuren",
+    "definition": "Dargestellte Person in einer Geschichte oder einem Bühnenstück.",
+    "example": "Meine liebste Figur im Roman ist die neugierige Briefträgerin."
+  },
+  {
+    "word": "firma",
+    "article": "die",
+    "plural": "Firmen",
+    "definition": "Unternehmen, das Waren herstellt, verkauft oder Dienstleistungen anbietet.",
+    "example": "Die Firma meines Onkels baut Fenster aus heimischem Holz."
+  },
+  {
+    "word": "fisch",
+    "article": "der",
+    "plural": "Fische",
+    "definition": "Im Wasser lebendes Wirbeltier mit Flossen und Kiemen.",
+    "example": "Ein silbriger Fisch schießt unter den Steg."
+  },
+  {
+    "word": "fjord",
+    "article": "der",
+    "plural": "Fjorde",
+    "definition": "Schmale, tief ins Land reichende Meeresbucht in einem ehemaligen Gletschertal.",
+    "example": "Unser Schiff fuhr langsam in den schmalen Fjord hinein."
+  },
+  {
+    "word": "flöte",
+    "article": "die",
+    "plural": "Flöten",
+    "definition": "Blasinstrument, bei dem ein Luftstrom an einer Kante einen Ton erzeugt.",
+    "example": "Auf der Flöte spielt Mia die ersten Takte des Liedes."
+  },
+  {
+    "word": "fluss",
+    "article": "der",
+    "plural": "Flüsse",
+    "definition": "Größeres Gewässer, das in einem natürlichen Bett durch die Landschaft fließt.",
+    "example": "Hinter der Mühle macht der Fluss eine weite Kurve."
+  },
+  {
+    "word": "folge",
+    "article": "die",
+    "plural": "Folgen",
+    "definition": "Einzelner Teil einer fortlaufenden Serie.",
+    "example": "Die letzte Folge des Krimis spielt auf einer Nordseeinsel."
+  },
+  {
+    "word": "frage",
+    "article": "die",
+    "plural": "Fragen",
+    "definition": "Äußerung, mit der man um eine Antwort bittet.",
+    "example": "Auf die letzte Frage im Quiz wusste niemand eine Antwort."
+  },
+  {
+    "word": "fuchs",
+    "article": "der",
+    "plural": "Füchse",
+    "definition": "Wild lebender Verwandter des Hundes mit spitzer Schnauze und buschigem Schwanz.",
+    "example": "Ein Fuchs huscht im Schein der Straßenlaterne über den Hof."
+  },
+  {
+    "word": "funke",
+    "article": "der",
+    "plural": "Funken",
+    "definition": "Winziges glühendes Teilchen, das durch die Luft fliegt.",
+    "example": "Ein Funke aus dem Lagerfeuer brannte ein Loch in meine Jacke."
+  },
+  {
+    "word": "gabel",
+    "article": "die",
+    "plural": "Gabeln",
+    "definition": "Besteckteil mit Zinken zum Aufspießen von Speisen.",
+    "example": "Lina wickelt die Spaghetti um die Gabel."
+  },
+  {
+    "word": "gasse",
+    "article": "die",
+    "plural": "Gassen",
+    "definition": "Schmale Straße zwischen Häusern.",
+    "example": "Aus einer Gasse hinter dem Markt duftet es nach frischem Brot."
+  },
+  {
+    "word": "gefäß",
+    "article": "das",
+    "plural": "Gefäße",
+    "definition": "Behälter zum Aufbewahren oder Transportieren von Stoffen.",
+    "example": "Fülle den heißen Sirup in ein hitzebeständiges Gefäß."
+  },
+  {
+    "word": "geier",
+    "article": "der",
+    "plural": "Geier",
+    "definition": "Großer Greifvogel, der sich vorwiegend von Aas ernährt.",
+    "example": "Hoch über der Schlucht kreiste ein Geier mit ausgebreiteten Flügeln."
+  },
+  {
+    "word": "geige",
+    "article": "die",
+    "plural": "Geigen",
+    "definition": "Kleines Streichinstrument mit vier Saiten, das man beim Spielen unter dem Kinn hält.",
+    "example": "Vor dem Konzert stimmt Ida ihre Geige."
+  },
+  {
+    "word": "geist",
+    "article": "der",
+    "plural": "Geister",
+    "definition": "Übernatürliches Wesen, das in Geschichten oft als Spukgestalt erscheint.",
+    "example": "Um Mitternacht rasselt der Geist auf dem Dachboden mit seinen Ketten."
+  },
+  {
+    "word": "geste",
+    "article": "die",
+    "plural": "Gesten",
+    "definition": "Bewegung, mit der jemand ohne Worte etwas ausdrückt.",
+    "example": "Mit einer einladenden Geste bot sie mir den freien Platz an."
+  },
+  {
+    "word": "gleis",
+    "article": "das",
+    "plural": "Gleise",
+    "definition": "Paar von Schienen, auf denen ein Zug fährt.",
+    "example": "Der Nachtzug nach Zürich fährt heute von Gleis sieben ab."
+  },
+  {
+    "word": "gräte",
+    "article": "die",
+    "plural": "Gräten",
+    "definition": "Dünner, spitzer Knochen im Fleisch eines Fisches.",
+    "example": "Beim ersten Bissen entdeckte ich eine Gräte im Filet."
+  },
+  {
+    "word": "griff",
+    "article": "der",
+    "plural": "Griffe",
+    "definition": "Teil eines Gegenstands, an dem man ihn mit der Hand hält oder bewegt.",
+    "example": "Der Griff der Pfanne ist noch heiß."
+  },
+  {
+    "word": "größe",
+    "article": "die",
+    "plural": "Größen",
+    "definition": "Angabe, für welche Körpermaße ein Kleidungsstück gedacht ist.",
+    "example": "Die Jacke gibt es noch in meiner Größe."
+  },
+  {
+    "word": "grube",
+    "article": "die",
+    "plural": "Gruben",
+    "definition": "Tiefes Loch im Boden, oft von Menschen ausgehoben.",
+    "example": "Für den jungen Kirschbaum heben wir eine Grube aus."
+  },
+  {
+    "word": "gurke",
+    "article": "die",
+    "plural": "Gurken",
+    "definition": "Längliche, wasserreiche Frucht mit meist grüner Schale, die man als Gemüse isst.",
+    "example": "Für den Salat hobelt Cem die Gurke in dünne Scheiben."
+  },
+  {
+    "word": "hafen",
+    "article": "der",
+    "plural": "Häfen",
+    "definition": "Geschützter Ort am Wasser, an dem Schiffe anlegen und Ladung aufnehmen können.",
+    "example": "Bei Sonnenaufgang laufen die Fischerboote aus dem Hafen aus."
+  },
+  {
+    "word": "haken",
+    "article": "der",
+    "plural": "Haken",
+    "definition": "Gebogener Gegenstand, an dem man etwas aufhängen oder befestigen kann.",
+    "example": "Mein Schlüssel hängt am Haken neben der Tür."
+  },
+  {
+    "word": "halle",
+    "article": "die",
+    "plural": "Hallen",
+    "definition": "Großer, hoher Raum oder ein Gebäude mit viel freier Fläche im Inneren.",
+    "example": "In der leeren Halle hallt jeder Schritt wider."
+  },
+  {
+    "word": "harfe",
+    "article": "die",
+    "plural": "Harfen",
+    "definition": "Zupfinstrument mit einem Rahmen und unterschiedlich langen Saiten.",
+    "example": "Die Musikerin strich mit den Fingern über die Saiten der Harfe."
+  },
+  {
+    "word": "hebel",
+    "article": "der",
+    "plural": "Hebel",
+    "definition": "Starrer Körper, der sich um einen festen Punkt drehen lässt und Kraft überträgt.",
+    "example": "Mit einem langen Brett als Hebel hoben wir den schweren Stein an."
+  },
+  {
+    "word": "hecke",
+    "article": "die",
+    "plural": "Hecken",
+    "definition": "Reihe dicht wachsender Sträucher, die oft ein Grundstück begrenzt.",
+    "example": "In der Hecke zum Nachbargarten brütet ein Zaunkönig."
+  },
+  {
+    "word": "herde",
+    "article": "die",
+    "plural": "Herden",
+    "definition": "Gruppe von Tieren derselben Art, die gemeinsam weidet oder umherzieht.",
+    "example": "Die Hirtin führt ihre Herde auf eine neue Weide."
+  },
+  {
+    "word": "höhle",
+    "article": "die",
+    "plural": "Höhlen",
+    "definition": "Natürlicher Hohlraum im Gestein mit Zugang nach außen.",
+    "example": "Im Winter schlafen in dieser Höhle zahlreiche Fledermäuse."
+  },
+  {
+    "word": "hotel",
+    "article": "das",
+    "plural": "Hotels",
+    "definition": "Betrieb, der Gästen Zimmer für die Nacht vermietet.",
+    "example": "Das kleine Hotel am Bahnhof bietet schon ab sechs Uhr Frühstück an."
+  },
+  {
+    "word": "hügel",
+    "article": "der",
+    "plural": "Hügel",
+    "definition": "Sanfte Erhebung im Gelände, die kleiner als ein Berg ist.",
+    "example": "Vom Hügel hinter dem Dorf rodelten wir bis zum Bach hinunter."
+  },
+  {
+    "word": "hürde",
+    "article": "die",
+    "plural": "Hürden",
+    "definition": "Hindernis, das beim Laufen oder Springen überwunden werden muss.",
+    "example": "Die Läuferin streifte die letzte Hürde mit dem Fuß."
+  },
+  {
+    "word": "hütte",
+    "article": "die",
+    "plural": "Hütten",
+    "definition": "Kleines, schlichtes Gebäude, oft aus Holz.",
+    "example": "Vor dem Gewitter suchen wir Schutz in einer Hütte."
+  },
+  {
+    "word": "ikone",
+    "article": "die",
+    "plural": "Ikonen",
+    "definition": "Religiöses Bild, das besonders in den orthodoxen Kirchen verehrt wird.",
+    "example": "Vor der alten Ikone brannten drei schmale Kerzen."
+  },
+  {
+    "word": "iltis",
+    "article": "der",
+    "plural": "Iltisse",
+    "definition": "Kleiner Marder mit dunklem Fell und hellen Zeichnungen im Gesicht.",
+    "example": "Eine Wildkamera filmte nachts einen Iltis am Teich."
+  },
+  {
+    "word": "imker",
+    "article": "der",
+    "plural": "Imker",
+    "definition": "Person, die Bienenvölker hält und betreut.",
+    "example": "Der Imker zeigte uns die Königin auf der Wabe."
+  },
+  {
+    "word": "indiz",
+    "article": "das",
+    "plural": "Indizien",
+    "definition": "Hinweis, der einen Schluss auf einen Sachverhalt zulässt.",
+    "example": "Die frische Reifenspur war das erste Indiz für einen zweiten Wagen."
+  },
+  {
+    "word": "insel",
+    "article": "die",
+    "plural": "Inseln",
+    "definition": "Landfläche, die ringsum von Wasser umgeben ist und nicht als Kontinent gilt.",
+    "example": "Zur Insel fährt zweimal am Tag eine Fähre."
+  },
+  {
+    "word": "jacke",
+    "article": "die",
+    "plural": "Jacken",
+    "definition": "Kleidungsstück mit Ärmeln, das man vorn öffnen kann und über anderen Sachen trägt.",
+    "example": "Im Futter meiner Jacke finde ich eine alte Kinokarte."
+  },
+  {
+    "word": "jäger",
+    "article": "der",
+    "plural": "Jäger",
+    "definition": "Person, die auf die Jagd geht.",
+    "example": "Der Jäger erkannte an den Spuren im Schnee, dass ein Fuchs vorbeigekommen war."
+  },
+  {
+    "word": "joker",
+    "article": "der",
+    "plural": "Joker",
+    "definition": "Spielkarte, die für verschiedene andere Karten eingesetzt werden kann.",
+    "example": "Mit dem Joker konnte ich die Reihe vervollständigen."
+  },
+  {
+    "word": "jolle",
+    "article": "die",
+    "plural": "Jollen",
+    "definition": "Kleines Segelboot mit einem Schwert anstelle eines festen Kiels.",
+    "example": "Bei der ersten Wende kenterte die Jolle."
+  },
+  {
+    "word": "jurte",
+    "article": "die",
+    "plural": "Jurten",
+    "definition": "Rundes Zelt mit einem Gerüst aus Holz und einer meist aus Filz gefertigten Hülle.",
+    "example": "Durch die Öffnung im Dach der Jurte sahen wir die Sterne."
+  },
+  {
+    "word": "juwel",
+    "article": "das",
+    "plural": "Juwelen",
+    "definition": "Besonders kostbarer, geschliffener Edelstein.",
+    "example": "In der Mitte der Krone funkelte ein blaues Juwel."
+  },
+  {
+    "word": "kabel",
+    "article": "das",
+    "plural": "Kabel",
+    "definition": "Ummantelte Leitung für Strom oder Signale.",
+    "example": "Das Kabel reicht gerade noch bis zur Steckdose."
+  },
+  {
+    "word": "käfer",
+    "article": "der",
+    "plural": "Käfer",
+    "definition": "Insekt, dessen harte Vorderflügel die Hinterflügel schützen.",
+    "example": "Ein grün schillernder Käfer krabbelte über meinen Ärmel."
+  },
+  {
+    "word": "kamel",
+    "article": "das",
+    "plural": "Kamele",
+    "definition": "Großes Wüstentier mit einem oder zwei Höckern, in denen es Fett speichert.",
+    "example": "Das Kamel kniete sich hin, damit wir das Gepäck abladen konnten."
+  },
+  {
+    "word": "kanne",
+    "article": "die",
+    "plural": "Kannen",
+    "definition": "Gefäß mit Henkel und Ausguss zum Einschenken.",
+    "example": "Auf dem Frühstückstisch steht eine Kanne frischer Kaffee."
+  },
+  {
+    "word": "kante",
+    "article": "die",
+    "plural": "Kanten",
+    "definition": "Linie, an der zwei Flächen eines Gegenstands zusammentreffen.",
+    "example": "Die scharfe Kante am Tisch schleifen wir mit Sandpapier ab."
+  },
+  {
+    "word": "kappe",
+    "article": "die",
+    "plural": "Kappen",
+    "definition": "Eng am Kopf sitzende Kopfbedeckung, oft mit einem Schirm.",
+    "example": "Der Wind wehte mir die Kappe vom Kopf."
+  },
+  {
+    "word": "karre",
+    "article": "die",
+    "plural": "Karren",
+    "definition": "Einfacher Wagen, den man schiebt oder zieht.",
+    "example": "Zu zweit schoben wir die schwere Karre den Hang hinauf."
+  },
+  {
+    "word": "karte",
+    "article": "die",
+    "plural": "Karten",
+    "definition": "Verkleinerte Darstellung eines Gebiets mit Orten, Wegen oder anderen Merkmalen.",
+    "example": "Auf der Karte ist unser Wanderweg rot markiert."
+  },
+  {
+    "word": "kasse",
+    "article": "die",
+    "plural": "Kassen",
+    "definition": "Stelle in einem Geschäft, an der man die Ware bezahlt.",
+    "example": "Vor uns an der Kasse zählt ein Kind sein Kleingeld."
+  },
+  {
+    "word": "kater",
+    "article": "der",
+    "plural": "Kater",
+    "definition": "Männliche Katze.",
+    "example": "Unser Kater schläft am liebsten im Wäschekorb."
+  },
+  {
+    "word": "katze",
+    "article": "die",
+    "plural": "Katzen",
+    "definition": "Kleines Raubtier mit einziehbaren Krallen, das viele Menschen als Haustier halten.",
+    "example": "Die Katze liegt zusammengerollt auf der warmen Fensterbank."
+  },
+  {
+    "word": "kegel",
+    "article": "der",
+    "plural": "Kegel",
+    "definition": "Geometrischer Körper, der sich von einer kreisförmigen Grundfläche zu einer Spitze verjüngt.",
+    "example": "Für den Turm des Modells bastelte Mia einen Kegel aus rotem Karton."
+  },
+  {
+    "word": "kelle",
+    "article": "die",
+    "plural": "Kellen",
+    "definition": "Großer, tiefer Löffel mit langem Stiel zum Schöpfen.",
+    "example": "Mit der Kelle füllte er die Suppe in die Schalen."
+  },
+  {
+    "word": "kerbe",
+    "article": "die",
+    "plural": "Kerben",
+    "definition": "Schmaler Einschnitt in eine feste Oberfläche.",
+    "example": "Für jeden Tag auf der Insel schnitzte sie eine Kerbe in den Stock."
+  },
+  {
+    "word": "kerze",
+    "article": "die",
+    "plural": "Kerzen",
+    "definition": "Lichtquelle aus Wachs oder einem ähnlichen Stoff mit einem Docht in der Mitte.",
+    "example": "Zum ersten Advent zünden wir eine Kerze an."
+  },
+  {
+    "word": "kette",
+    "article": "die",
+    "plural": "Ketten",
+    "definition": "Reihe miteinander verbundener Glieder.",
+    "example": "Die Kette am Fahrrad ist vom Zahnrad gesprungen."
+  },
+  {
+    "word": "keule",
+    "article": "die",
+    "plural": "Keulen",
+    "definition": "An einem Ende verdickter Stock, der als Schlagwaffe dient.",
+    "example": "Der Riese im Märchen schwang eine mächtige Keule."
+  },
+  {
+    "word": "kieme",
+    "article": "die",
+    "plural": "Kiemen",
+    "definition": "Organ, mit dem Fische und andere Wassertiere Sauerstoff aus dem Wasser aufnehmen.",
+    "example": "Unter dem angehobenen Deckel war die rote Kieme des Fisches zu sehen."
+  },
+  {
+    "word": "kiste",
+    "article": "die",
+    "plural": "Kisten",
+    "definition": "Eckiger, fester Behälter zum Lagern oder Transportieren von Dingen.",
+    "example": "Die letzte Kiste mit Büchern muss noch in den dritten Stock."
+  },
+  {
+    "word": "klaue",
+    "article": "die",
+    "plural": "Klauen",
+    "definition": "Stark gebogene, scharfe Kralle eines Tieres.",
+    "example": "Der Adler hielt einen Fisch in der linken Klaue."
+  },
+  {
+    "word": "kleid",
+    "article": "das",
+    "plural": "Kleider",
+    "definition": "Einteiliges Kleidungsstück, das Oberteil und Rock verbindet.",
+    "example": "Für das Sommerfest näht Sara ein Kleid mit großen Taschen."
+  },
+  {
+    "word": "knopf",
+    "article": "der",
+    "plural": "Knöpfe",
+    "definition": "Kleiner Verschluss, den man durch ein passendes Loch im Stoff schiebt.",
+    "example": "Der oberste Knopf am Mantel lässt sich kaum schließen."
+  },
+  {
+    "word": "koala",
+    "article": "der",
+    "plural": "Koalas",
+    "definition": "Australisches Beuteltier, das auf Bäumen lebt und vor allem Eukalyptusblätter frisst.",
+    "example": "Hoch oben in einer Astgabel döste ein Koala."
+  },
+  {
+    "word": "kobra",
+    "article": "die",
+    "plural": "Kobras",
+    "definition": "Giftschlange, die bei Gefahr ihren Hals verbreitern kann.",
+    "example": "Die Kobra richtete sich auf und spreizte ihren Hals."
+  },
+  {
+    "word": "köder",
+    "article": "der",
+    "plural": "Köder",
+    "definition": "Etwas, das ein Tier anlocken soll, etwa Futter an einem Angelhaken.",
+    "example": "Als Köder nahm meine Schwester ein Stück Brot."
+  },
+  {
+    "word": "kopie",
+    "article": "die",
+    "plural": "Kopien",
+    "definition": "Nachbildung oder Abschrift eines Originals.",
+    "example": "Bitte legen Sie dem Antrag eine Kopie des Zeugnisses bei."
+  },
+  {
+    "word": "kraft",
+    "article": "die",
+    "plural": "Kräfte",
+    "definition": "Fähigkeit, mit den Muskeln etwas zu bewegen oder festzuhalten.",
+    "example": "Für das letzte Stück der Kletterwand braucht Jule ihre ganze Kraft."
+  },
+  {
+    "word": "krähe",
+    "article": "die",
+    "plural": "Krähen",
+    "definition": "Meist dunkler Rabenvogel mit kräftigem Schnabel und rauem Ruf.",
+    "example": "Eine Krähe ließ eine Walnuss auf das Pflaster fallen."
+  },
+  {
+    "word": "krise",
+    "article": "die",
+    "plural": "Krisen",
+    "definition": "Schwierige Lage, in der eine entscheidende Veränderung bevorsteht oder nötig ist.",
+    "example": "Nach dem Verlust des größten Auftrags geriet die Firma in eine Krise."
+  },
+  {
+    "word": "krone",
+    "article": "die",
+    "plural": "Kronen",
+    "definition": "Kostbarer Kopfschmuck als Zeichen königlicher Würde.",
+    "example": "Im Märchen trägt der Frosch eine goldene Krone."
+  },
+  {
+    "word": "kröte",
+    "article": "die",
+    "plural": "Kröten",
+    "definition": "Gedrungener Froschlurch mit meist warziger Haut und kurzen Hinterbeinen.",
+    "example": "Unter dem feuchten Brett saß eine dicke Kröte."
+  },
+  {
+    "word": "kübel",
+    "article": "der",
+    "plural": "Kübel",
+    "definition": "Großes, oben offenes Gefäß, oft für Pflanzen oder Flüssigkeiten.",
+    "example": "Den Kübel mit dem Zitronenbaum stellen wir im Herbst ins Haus."
+  },
+  {
+    "word": "küche",
+    "article": "die",
+    "plural": "Küchen",
+    "definition": "Raum, in dem man Essen zubereitet.",
+    "example": "Aus der Küche dringt der Duft von Zimt und Äpfeln."
+  },
+  {
+    "word": "kugel",
+    "article": "die",
+    "plural": "Kugeln",
+    "definition": "Runder Körper, dessen Oberfläche überall gleich weit vom Mittelpunkt entfernt ist.",
+    "example": "Aus dem letzten Stück Ton formt Leo eine Kugel."
+  },
+  {
+    "word": "kuhle",
+    "article": "die",
+    "plural": "Kuhlen",
+    "definition": "Flache Vertiefung im Boden oder in einer anderen Oberfläche.",
+    "example": "Der Hund grub sich eine Kuhle in den kühlen Sand."
+  },
+  {
+    "word": "küken",
+    "article": "das",
+    "plural": "Küken",
+    "definition": "Junger Vogel, besonders ein frisch geschlüpftes Huhn.",
+    "example": "Das letzte Küken pickte ein Loch in die Eierschale."
+  },
+  {
+    "word": "kurve",
+    "article": "die",
+    "plural": "Kurven",
+    "definition": "Biegung einer Straße oder einer anderen Strecke.",
+    "example": "Hinter der nächsten Kurve kommt schon der See in Sicht."
+  },
+  {
+    "word": "küste",
+    "article": "die",
+    "plural": "Küsten",
+    "definition": "Landstreifen am Meer.",
+    "example": "Der Radweg führt direkt an der Küste entlang."
+  },
+  {
+    "word": "laden",
+    "article": "der",
+    "plural": "Läden",
+    "definition": "Geschäft, in dem Waren verkauft werden.",
+    "example": "Der kleine Laden an der Ecke verkauft auch sonntags Brötchen."
+  },
+  {
+    "word": "laken",
+    "article": "das",
+    "plural": "Laken",
+    "definition": "Großes Tuch, das über die Matratze eines Bettes gezogen wird.",
+    "example": "An einer Ecke hatte sich das Laken gelöst."
+  },
+  {
+    "word": "lampe",
+    "article": "die",
+    "plural": "Lampen",
+    "definition": "Gegenstand, der Licht spendet und einen Bereich beleuchtet.",
+    "example": "Über dem Esstisch hängt eine Lampe aus buntem Glas."
+  },
+  {
+    "word": "lanze",
+    "article": "die",
+    "plural": "Lanzen",
+    "definition": "Lange Stoßwaffe mit einer Spitze am Ende eines Schafts.",
+    "example": "Der Ritter auf dem Wandteppich trägt eine Lanze."
+  },
+  {
+    "word": "larve",
+    "article": "die",
+    "plural": "Larven",
+    "definition": "Frühe Entwicklungsform eines Tieres, die sich deutlich vom erwachsenen Tier unterscheidet.",
+    "example": "Die Raupe ist die Larve des Schmetterlings."
+  },
+  {
+    "word": "laube",
+    "article": "die",
+    "plural": "Lauben",
+    "definition": "Kleines Gartenhaus oder überdachter Sitzplatz im Grünen.",
+    "example": "Bei Regen trinken wir unseren Kaffee in der Laube."
+  },
+  {
+    "word": "laune",
+    "article": "die",
+    "plural": "Launen",
+    "definition": "Stimmung, in der sich jemand gerade befindet.",
+    "example": "Das Lied im Radio machte mir sofort gute Laune."
+  },
+  {
+    "word": "lehne",
+    "article": "die",
+    "plural": "Lehnen",
+    "definition": "Teil eines Sitzmöbels, der den Rücken oder die Arme stützt.",
+    "example": "Über der Lehne des Stuhls hing noch sein Jackett."
+  },
+  {
+    "word": "leine",
+    "article": "die",
+    "plural": "Leinen",
+    "definition": "Langes, dünnes Seil zum Festbinden oder Führen.",
+    "example": "Am Waldrand nehme ich den Hund an die Leine."
+  },
+  {
+    "word": "liege",
+    "article": "die",
+    "plural": "Liegen",
+    "definition": "Möbelstück zum ausgestreckten Ruhen.",
+    "example": "Am Beckenrand ist noch eine Liege im Schatten frei."
+  },
+  {
+    "word": "lilie",
+    "article": "die",
+    "plural": "Lilien",
+    "definition": "Zwiebelpflanze mit großen, auffälligen Blüten aus sechs Blütenblättern.",
+    "example": "Die weiße Lilie in der Vase duftete im ganzen Zimmer."
+  },
+  {
+    "word": "linde",
+    "article": "die",
+    "plural": "Linden",
+    "definition": "Laubbaum mit herzförmigen Blättern und duftenden Blüten.",
+    "example": "Im Juni summen in der Linde vor dem Haus unzählige Bienen."
+  },
+  {
+    "word": "linie",
+    "article": "die",
+    "plural": "Linien",
+    "definition": "Durchgehender Strich, der gerade oder gebogen sein kann.",
+    "example": "Mit dem Lineal zieht Amir eine Linie quer über das Blatt."
+  },
+  {
+    "word": "linse",
+    "article": "die",
+    "plural": "Linsen",
+    "definition": "Durchsichtiger Körper mit gewölbter Fläche, der Licht bündelt oder zerstreut.",
+    "example": "Auf der Linse meiner Kamera ist ein Fingerabdruck."
+  },
+  {
+    "word": "lippe",
+    "article": "die",
+    "plural": "Lippen",
+    "definition": "Einer der beiden weichen Ränder der Mundöffnung.",
+    "example": "Beim Essen habe ich mir auf die Lippe gebissen."
+  },
+  {
+    "word": "liste",
+    "article": "die",
+    "plural": "Listen",
+    "definition": "Folge von Einträgen, die untereinander oder nebeneinander angeordnet sind.",
+    "example": "Ich strich die letzten beiden Einkäufe von der Liste."
+  },
+  {
+    "word": "locke",
+    "article": "die",
+    "plural": "Locken",
+    "definition": "Haarsträhne, die sich von selbst oder durch Frisieren kringelt.",
+    "example": "Eine dunkle Locke fällt ihr in die Stirn."
+  },
+  {
+    "word": "loipe",
+    "article": "die",
+    "plural": "Loipen",
+    "definition": "Für den Skilanglauf vorbereitete Strecke im Schnee.",
+    "example": "Die Loipe führt am Waldrand entlang bis zur alten Mühle."
+  },
+  {
+    "word": "lotse",
+    "article": "der",
+    "plural": "Lotsen",
+    "definition": "Ortskundige Person, die Schiffe durch schwierige Gewässer führt.",
+    "example": "Vor der Hafeneinfahrt kam ein Lotse an Bord."
+  },
+  {
+    "word": "lücke",
+    "article": "die",
+    "plural": "Lücken",
+    "definition": "Freie Stelle in einer sonst geschlossenen Reihe oder Fläche.",
+    "example": "Durch eine Lücke im Zaun schlüpft der Igel in den Garten."
+  },
+  {
+    "word": "lunge",
+    "article": "die",
+    "plural": "Lungen",
+    "definition": "Atmungsorgan, über das Sauerstoff ins Blut gelangt und Kohlendioxid abgegeben wird.",
+    "example": "Beim tiefen Einatmen dehnt sich die Lunge aus."
+  },
+  {
+    "word": "magen",
+    "article": "der",
+    "plural": "Mägen",
+    "definition": "Organ, das Nahrung aus der Speiseröhre aufnimmt und weiterverdaut.",
+    "example": "Schon vor der Mittagspause knurrte mir der Magen."
+  },
+  {
+    "word": "maler",
+    "article": "der",
+    "plural": "Maler",
+    "definition": "Künstler, der Bilder mit Farben gestaltet.",
+    "example": "Der Maler stellte seine Staffelei am Flussufer auf."
+  },
+  {
+    "word": "mango",
+    "article": "die",
+    "plural": "Mangos",
+    "definition": "Tropische Frucht mit saftigem Fruchtfleisch und einem großen, flachen Kern.",
+    "example": "Für den Obstsalat schnitt ich die Mango in kleine Würfel."
+  },
+  {
+    "word": "mappe",
+    "article": "die",
+    "plural": "Mappen",
+    "definition": "Flacher Behälter zum Aufbewahren und Transportieren von Papieren.",
+    "example": "Ihre besten Zeichnungen bewahrt sie in einer blauen Mappe auf."
+  },
+  {
+    "word": "marke",
+    "article": "die",
+    "plural": "Marken",
+    "definition": "Kleines Wertzeichen, das man als Nachweis für bezahltes Porto auf eine Sendung klebt.",
+    "example": "Auf der Marke in der oberen rechten Ecke ist ein Leuchtturm zu sehen."
+  },
+  {
+    "word": "markt",
+    "article": "der",
+    "plural": "Märkte",
+    "definition": "Ort, an dem Händler ihre Waren an Ständen anbieten.",
+    "example": "Auf dem Markt kaufen wir den ersten Spargel der Saison."
+  },
+  {
+    "word": "maske",
+    "article": "die",
+    "plural": "Masken",
+    "definition": "Bedeckung für das ganze Gesicht oder einen Teil davon.",
+    "example": "Hinter der bunten Maske erkenne ich meinen Bruder kaum."
+  },
+  {
+    "word": "matte",
+    "article": "die",
+    "plural": "Matten",
+    "definition": "Flache Unterlage aus weichem oder geflochtenem Material.",
+    "example": "Vor dem Handstand legten wir eine dicke Matte auf den Hallenboden."
+  },
+  {
+    "word": "mauer",
+    "article": "die",
+    "plural": "Mauern",
+    "definition": "Feste Wand aus Steinen oder Beton, die etwa ein Grundstück begrenzt.",
+    "example": "Auf der sonnigen Mauer wärmt sich eine Eidechse."
+  },
+  {
+    "word": "meile",
+    "article": "die",
+    "plural": "Meilen",
+    "definition": "Längenmaß, das in Großbritannien und den USA rund 1,6 Kilometern entspricht.",
+    "example": "Vom Motel bis zur nächsten Tankstelle war es noch eine Meile."
+  },
+  {
+    "word": "meise",
+    "article": "die",
+    "plural": "Meisen",
+    "definition": "Kleiner, lebhafter Singvogel mit kurzem Schnabel, der meist in Höhlen brütet.",
+    "example": "Eine Meise holte sich einen Sonnenblumenkern aus dem Futterhaus."
+  },
+  {
+    "word": "meute",
+    "article": "die",
+    "plural": "Meuten",
+    "definition": "Gruppe von Hunden, die gemeinsam jagen.",
+    "example": "Die Meute nahm am Waldrand die Spur auf."
+  },
+  {
+    "word": "miene",
+    "article": "die",
+    "plural": "Mienen",
+    "definition": "Gesichtsausdruck, der eine Stimmung oder Haltung erkennen lässt.",
+    "example": "Mit ernster Miene las die Ärztin den Befund ein zweites Mal."
+  },
+  {
+    "word": "milbe",
+    "article": "die",
+    "plural": "Milben",
+    "definition": "Meist winziges Spinnentier, das etwa im Boden, im Staub oder auf der Haut lebt.",
+    "example": "Unter dem Mikroskop erkannten wir die acht Beine der Milbe."
+  },
+  {
+    "word": "mixer",
+    "article": "der",
+    "plural": "Mixer",
+    "definition": "Elektrisches Küchengerät zum Zerkleinern oder Vermischen von Zutaten.",
+    "example": "Für den Frühstücksdrink gab ich eine Banane und etwas Milch in den Mixer."
+  },
+  {
+    "word": "möhre",
+    "article": "die",
+    "plural": "Möhren",
+    "definition": "Essbare, meist orangefarbene Wurzel der Karottenpflanze.",
+    "example": "Das Kaninchen knabberte an einer Möhre."
+  },
+  {
+    "word": "motor",
+    "article": "der",
+    "plural": "Motoren",
+    "definition": "Maschine, die Energie in Bewegung umsetzt.",
+    "example": "Der Motor des alten Traktors springt erst beim dritten Versuch an."
+  },
+  {
+    "word": "mücke",
+    "article": "die",
+    "plural": "Mücken",
+    "definition": "Kleines, schlankes Insekt mit zwei Flügeln und langen Beinen.",
+    "example": "Die ganze Nacht summte eine Mücke um meinen Kopf."
+  },
+  {
+    "word": "mühle",
+    "article": "die",
+    "plural": "Mühlen",
+    "definition": "Anlage, in der etwa Getreide zwischen Steinen oder Walzen zerkleinert wird.",
+    "example": "Das Wasserrad der alten Mühle dreht sich wieder."
+  },
+  {
+    "word": "mumie",
+    "article": "die",
+    "plural": "Mumien",
+    "definition": "Durch Austrocknung oder besondere Behandlung erhaltener toter Körper.",
+    "example": "Auf dem Röntgenbild der Mumie entdeckte das Team ein Amulett."
+  },
+  {
+    "word": "münze",
+    "article": "die",
+    "plural": "Münzen",
+    "definition": "Geprägtes Geldstück aus Metall.",
+    "example": "Die Münze fällt klirrend in den Automaten."
+  },
+  {
+    "word": "mütze",
+    "article": "die",
+    "plural": "Mützen",
+    "definition": "Weiche Kopfbedeckung, die oft auch die Ohren wärmt.",
+    "example": "Im eisigen Wind zieht Malte die Mütze tiefer ins Gesicht."
+  },
+  {
+    "word": "nabel",
+    "article": "der",
+    "plural": "Nabel",
+    "definition": "Narbe am Bauch, die nach dem Abfallen der Nabelschnur zurückbleibt.",
+    "example": "Am Beckenrand reichte mir das Wasser nur bis zum Nabel."
+  },
+  {
+    "word": "nacht",
+    "article": "die",
+    "plural": "Nächte",
+    "definition": "Zeit zwischen Sonnenuntergang und Sonnenaufgang.",
+    "example": "In der klaren Nacht sehen wir die Milchstraße."
+  },
+  {
+    "word": "nadel",
+    "article": "die",
+    "plural": "Nadeln",
+    "definition": "Dünnes, spitzes Werkzeug mit einem Öhr für den Nähfaden.",
+    "example": "Ich fädle den blauen Faden durch das Öhr der Nadel."
+  },
+  {
+    "word": "nagel",
+    "article": "der",
+    "plural": "Nägel",
+    "definition": "Spitzer Metallstift mit einem Kopf, den man etwa in Holz schlägt.",
+    "example": "Mit drei Schlägen treibt Jo den Nagel ins Brett."
+  },
+  {
+    "word": "narbe",
+    "article": "die",
+    "plural": "Narben",
+    "definition": "Sichtbare Spur einer verheilten Verletzung auf der Haut.",
+    "example": "Eine schmale Narbe über der Augenbraue erinnert mich an den Sturz."
+  },
+  {
+    "word": "neffe",
+    "article": "der",
+    "plural": "Neffen",
+    "definition": "Sohn des eigenen Bruders oder der eigenen Schwester.",
+    "example": "Mein Neffe hat mir zum Geburtstag ein Bild von seiner Schule gemalt."
+  },
+  {
+    "word": "nelke",
+    "article": "die",
+    "plural": "Nelken",
+    "definition": "Zierpflanze mit oft duftenden Blüten und gezackten Blütenblättern.",
+    "example": "Im Knopfloch seines Anzugs steckte eine rote Nelke."
+  },
+  {
+    "word": "niere",
+    "article": "die",
+    "plural": "Nieren",
+    "definition": "Organ, das Abfallstoffe und überschüssiges Wasser aus dem Blut filtert und Urin bildet.",
+    "example": "Beim Ultraschall entdeckte die Ärztin einen kleinen Stein in der linken Niere."
+  },
+  {
+    "word": "nonne",
+    "article": "die",
+    "plural": "Nonnen",
+    "definition": "Frau, die einer klösterlichen Gemeinschaft angehört.",
+    "example": "Eine Nonne zeigt uns den Kräutergarten des Klosters."
+  },
+  {
+    "word": "noppe",
+    "article": "die",
+    "plural": "Noppen",
+    "definition": "Kleine, meist rundliche Erhebung auf einer Oberfläche.",
+    "example": "An der Schuhsohle fehlte eine kleine Noppe."
+  },
+  {
+    "word": "nudel",
+    "article": "die",
+    "plural": "Nudeln",
+    "definition": "Geformtes Stück Teig, das meist in Wasser gekocht wird.",
+    "example": "Eine besonders lange Nudel hängt über den Tellerrand."
+  },
+  {
+    "word": "ochse",
+    "article": "der",
+    "plural": "Ochsen",
+    "definition": "Kastriertes männliches Rind.",
+    "example": "Ein kräftiger Ochse zog den Pflug über den Acker."
+  },
+  {
+    "word": "ölbad",
+    "article": "das",
+    "plural": "Ölbäder",
+    "definition": "Bad in Wasser, dem ein pflegendes Öl zugesetzt ist.",
+    "example": "Gegen die trockene Haut empfahl mir die Ärztin ein rückfettendes Ölbad."
+  },
+  {
+    "word": "olive",
+    "article": "die",
+    "plural": "Oliven",
+    "definition": "Grüne bis schwarze Steinfrucht des Ölbaums.",
+    "example": "In der letzten Olive war noch ein Kern."
+  },
+  {
+    "word": "onkel",
+    "article": "der",
+    "plural": "Onkel",
+    "definition": "Bruder eines Elternteils oder männlicher Ehepartner einer Tante oder eines Onkels.",
+    "example": "Mein Onkel holt mich mit seinem alten Motorrad ab."
+  },
+  {
+    "word": "orgel",
+    "article": "die",
+    "plural": "Orgeln",
+    "definition": "Tasteninstrument, bei dem der Klang traditionell durch Luft in Pfeifen entsteht.",
+    "example": "Zum Abschluss spielte die Organistin eine Fuge auf der großen Orgel."
+  },
+  {
+    "word": "paket",
+    "article": "das",
+    "plural": "Pakete",
+    "definition": "Verpackte Sendung, die meist in einem Karton verschickt wird.",
+    "example": "Das Paket mit den neuen Schuhen steht vor der Wohnungstür."
+  },
+  {
+    "word": "palme",
+    "article": "die",
+    "plural": "Palmen",
+    "definition": "Pflanze warmer Regionen, die oft einen hohen Stamm und einen Schopf großer Blätter hat.",
+    "example": "Unter der Palme am Strand breiten wir unsere Handtücher aus."
+  },
+  {
+    "word": "panda",
+    "article": "der",
+    "plural": "Pandas",
+    "definition": "Schwarz-weißer Bär aus China, der sich vorwiegend von Bambus ernährt.",
+    "example": "Der Panda hielt den Bambusstängel mit beiden Vorderpfoten fest."
+  },
+  {
+    "word": "panne",
+    "article": "die",
+    "plural": "Pannen",
+    "definition": "Plötzliche Störung, durch die ein Fahrzeug oder ein Gerät ausfällt.",
+    "example": "Wegen einer Panne mussten wir auf dem Rastplatz auf den Abschleppwagen warten."
+  },
+  {
+    "word": "pauke",
+    "article": "die",
+    "plural": "Pauken",
+    "definition": "Großes Schlaginstrument mit einem Fell über einem kesselförmigen Klangkörper.",
+    "example": "Mit einem weichen Schlägel schlug sie die Pauke an."
+  },
+  {
+    "word": "pause",
+    "article": "die",
+    "plural": "Pausen",
+    "definition": "Kurze Unterbrechung einer Tätigkeit oder Veranstaltung.",
+    "example": "In der Pause spielen wir auf dem Schulhof Tischtennis."
+  },
+  {
+    "word": "perle",
+    "article": "die",
+    "plural": "Perlen",
+    "definition": "Glänzendes, oft rundes Gebilde, das in bestimmten Muscheln entstehen kann.",
+    "example": "Der Goldschmied fasst eine rosa Perle in Silber."
+  },
+  {
+    "word": "pfeil",
+    "article": "der",
+    "plural": "Pfeile",
+    "definition": "Dünnes Geschoss mit einer Spitze, das man mit einem Bogen abschießt.",
+    "example": "Der Pfeil steckt mitten in der Zielscheibe."
+  },
+  {
+    "word": "pferd",
+    "article": "das",
+    "plural": "Pferde",
+    "definition": "Großes Huftier mit Mähne, das Menschen unter anderem zum Reiten halten.",
+    "example": "Das braune Pferd springt mühelos über das Hindernis."
+  },
+  {
+    "word": "pfote",
+    "article": "die",
+    "plural": "Pfoten",
+    "definition": "Fuß bestimmter Säugetiere mit Krallen und weichen Ballen.",
+    "example": "Der Welpe legt mir eine Pfote aufs Knie."
+  },
+  {
+    "word": "phase",
+    "article": "die",
+    "plural": "Phasen",
+    "definition": "Zeitlich abgegrenzter Abschnitt einer Entwicklung oder eines Vorgangs.",
+    "example": "In der letzten Phase des Umbaus werden die Böden verlegt."
+  },
+  {
+    "word": "pille",
+    "article": "die",
+    "plural": "Pillen",
+    "definition": "Kleine, feste und meist runde Arznei zum Schlucken.",
+    "example": "Mit einem Schluck Wasser bekam er die bittere Pille hinunter."
+  },
+  {
+    "word": "piste",
+    "article": "die",
+    "plural": "Pisten",
+    "definition": "Für die Abfahrt auf Skiern oder dem Snowboard hergerichteter Hang.",
+    "example": "Nach dem Frühstück hatten wir die frisch präparierte Piste für uns allein."
+  },
+  {
+    "word": "pizza",
+    "article": "die",
+    "plural": "Pizzen",
+    "definition": "Flacher, belegter und im Ofen gebackener Teigfladen aus der italienischen Küche.",
+    "example": "Wir teilen uns eine Pizza mit Pilzen und Oliven."
+  },
+  {
+    "word": "platz",
+    "article": "der",
+    "plural": "Plätze",
+    "definition": "Freie Fläche zwischen Gebäuden, auf der Menschen zusammenkommen können.",
+    "example": "Vor dem Rathaus füllt sich der Platz mit Gästen."
+  },
+  {
+    "word": "preis",
+    "article": "der",
+    "plural": "Preise",
+    "definition": "Geldbetrag, den man für eine Ware oder Leistung bezahlt.",
+    "example": "Auf dem Schild steht der Preis für ein Kilo Kirschen."
+  },
+  {
+    "word": "pudel",
+    "article": "der",
+    "plural": "Pudel",
+    "definition": "Hund mit dichtem, lockigem Fell und hängenden Ohren.",
+    "example": "Der schwarze Pudel brachte den Ball ans Ufer zurück."
+  },
+  {
+    "word": "punkt",
+    "article": "der",
+    "plural": "Punkte",
+    "definition": "Sehr kleines, rundes Zeichen, etwa am Ende eines Aussagesatzes.",
+    "example": "Hinter dem letzten Wort fehlt noch ein Punkt."
+  },
+  {
+    "word": "quote",
+    "article": "die",
+    "plural": "Quoten",
+    "definition": "Anteil an einer Gesamtmenge, meist in Prozent angegeben.",
+    "example": "Die Quote der bestandenen Prüfungen stieg auf neunzig Prozent."
+  },
+  {
+    "word": "radio",
+    "article": "das",
+    "plural": "Radios",
+    "definition": "Gerät zum Empfangen und Abspielen von Hörfunksendungen.",
+    "example": "Im Radio läuft gerade der Wetterbericht für die Küste."
+  },
+  {
+    "word": "rampe",
+    "article": "die",
+    "plural": "Rampen",
+    "definition": "Schräge Fläche, die zwei unterschiedlich hohe Ebenen verbindet.",
+    "example": "Über die Rampe schob ich den Kinderwagen in den Bus."
+  },
+  {
+    "word": "ranke",
+    "article": "die",
+    "plural": "Ranken",
+    "definition": "Dünner Pflanzenteil, der sich um eine Stütze windet und der Pflanze Halt gibt.",
+    "example": "Eine Ranke der Erbsenpflanze hatte sich um den Draht gewickelt."
+  },
+  {
+    "word": "ratte",
+    "article": "die",
+    "plural": "Ratten",
+    "definition": "Nagetier mit spitzer Schnauze und langem, fast nacktem Schwanz.",
+    "example": "Eine Ratte verschwand unter dem Holzsteg am Kanal."
+  },
+  {
+    "word": "raupe",
+    "article": "die",
+    "plural": "Raupen",
+    "definition": "Larve eines Schmetterlings, die sich vor der Verwandlung zum Falter verpuppt.",
+    "example": "Eine grüne Raupe frisst Löcher ins Kohlblatt."
+  },
+  {
+    "word": "regal",
+    "article": "das",
+    "plural": "Regale",
+    "definition": "Möbelstück mit übereinander angeordneten Böden zum Abstellen von Dingen.",
+    "example": "Die Kochbücher stehen ganz oben im Regal."
+  },
+  {
+    "word": "reibe",
+    "article": "die",
+    "plural": "Reiben",
+    "definition": "Küchengerät mit einer rauen oder scharfkantigen Fläche zum Zerkleinern von Lebensmitteln.",
+    "example": "Für die Zitronenschale nehme ich die feinste Seite der Reibe."
+  },
+  {
+    "word": "reihe",
+    "article": "die",
+    "plural": "Reihen",
+    "definition": "Anordnung von Dingen oder Personen neben- oder hintereinander.",
+    "example": "Wir saßen im Kino in der dritten Reihe."
+  },
+  {
+    "word": "reise",
+    "article": "die",
+    "plural": "Reisen",
+    "definition": "Fahrt oder Flug an einen anderen Ort, oft mit längerem Aufenthalt.",
+    "example": "Unsere Reise nach Schweden beginnt mit einer Nacht auf der Fähre."
+  },
+  {
+    "word": "riese",
+    "article": "der",
+    "plural": "Riesen",
+    "definition": "Menschengestalt von gewaltiger Größe in Märchen und Sagen.",
+    "example": "Der Riese steigt mit einem einzigen Schritt über den Fluss."
+  },
+  {
+    "word": "rille",
+    "article": "die",
+    "plural": "Rillen",
+    "definition": "Schmale, längliche Vertiefung in einer Oberfläche.",
+    "example": "Die Nadel des Plattenspielers sprang aus der Rille."
+  },
+  {
+    "word": "rinde",
+    "article": "die",
+    "plural": "Rinden",
+    "definition": "Äußere, schützende Schicht am Stamm und an den Ästen eines Baumes.",
+    "example": "In den Ritzen der Rinde verstecken sich kleine Käfer."
+  },
+  {
+    "word": "rinne",
+    "article": "die",
+    "plural": "Rinnen",
+    "definition": "Längliche Vertiefung, durch die Wasser abfließen kann.",
+    "example": "Das Regenwasser floss durch eine schmale Rinne zum Gully."
+  },
+  {
+    "word": "rippe",
+    "article": "die",
+    "plural": "Rippen",
+    "definition": "Gebogener Knochen, der einen Teil des Brustkorbs bildet.",
+    "example": "Beim Sturz vom Rad brach er sich eine Rippe."
+  },
+  {
+    "word": "robbe",
+    "article": "die",
+    "plural": "Robben",
+    "definition": "Im Wasser lebendes Säugetier mit flossenförmigen Gliedmaßen, das auch an Land oder auf Eis ruht.",
+    "example": "Nur die Schnauze der Robbe ragte aus dem Wasser."
+  },
+  {
+    "word": "rolle",
+    "article": "die",
+    "plural": "Rollen",
+    "definition": "Figur, die jemand in einem Theaterstück oder Film verkörpert.",
+    "example": "Im Schultheater übernimmt Mila die Rolle der Königin."
+  },
+  {
+    "word": "roman",
+    "article": "der",
+    "plural": "Romane",
+    "definition": "Längere erzählende Geschichte in Buchform, meist mit erfundener Handlung.",
+    "example": "Der Roman spielt in einem Fischerdorf an der Ostsee."
+  },
+  {
+    "word": "route",
+    "article": "die",
+    "plural": "Routen",
+    "definition": "Geplanter oder tatsächlich zurückgelegter Weg von einem Ort zum anderen.",
+    "example": "Wegen der Baustelle schlug uns das Navi eine andere Route vor."
+  },
+  {
+    "word": "rudel",
+    "article": "das",
+    "plural": "Rudel",
+    "definition": "Gruppe zusammenlebender Säugetiere einer Art, etwa Wölfe oder Hirsche.",
+    "example": "Ein Rudel Wölfe zog im Morgengrauen über den zugefrorenen See."
+  },
+  {
+    "word": "ruder",
+    "article": "das",
+    "plural": "Ruder",
+    "definition": "Bewegliche Vorrichtung zum Steuern eines Schiffes oder Bootes.",
+    "example": "Die Seglerin legte das Ruder nach Steuerbord."
+  },
+  {
+    "word": "runde",
+    "article": "die",
+    "plural": "Runden",
+    "definition": "Weg, der wieder zum Ausgangspunkt zurückführt.",
+    "example": "Vor dem Frühstück laufe ich eine Runde um den See."
+  },
+  {
+    "word": "säbel",
+    "article": "der",
+    "plural": "Säbel",
+    "definition": "Hiebwaffe mit meist gebogener, einseitig geschärfter Klinge.",
+    "example": "Im Museum hing neben der Uniform ein Säbel."
+  },
+  {
+    "word": "sache",
+    "article": "die",
+    "plural": "Sachen",
+    "definition": "Gegenstand, den man nicht genauer benennt.",
+    "example": "Eine Sache fehlt noch im Rucksack, nämlich die Trinkflasche."
+  },
+  {
+    "word": "saite",
+    "article": "die",
+    "plural": "Saiten",
+    "definition": "Gespannter Faden oder Draht, der beim Schwingen einen Ton erzeugt.",
+    "example": "Mitten im Konzert reißt eine Saite der Gitarre."
+  },
+  {
+    "word": "salat",
+    "article": "der",
+    "plural": "Salate",
+    "definition": "Kalte Speise aus gemischten Zutaten, oft mit Essig und Öl angemacht.",
+    "example": "In den Salat kommen heute Tomaten, Gurken und frische Minze."
+  },
+  {
+    "word": "salbe",
+    "article": "die",
+    "plural": "Salben",
+    "definition": "Streichfähiges Mittel zur Behandlung der Haut.",
+    "example": "Die Ärztin verschrieb mir eine Salbe gegen den Ausschlag."
+  },
+  {
+    "word": "salon",
+    "article": "der",
+    "plural": "Salons",
+    "definition": "Geschäftsraum, in dem etwa Haare geschnitten oder frisiert werden.",
+    "example": "Die Friseurin eröffnet im Mai ihren eigenen Salon."
+  },
+  {
+    "word": "salto",
+    "article": "der",
+    "plural": "Saltos",
+    "definition": "Sprung mit einer ganzen Drehung um die Querachse des Körpers.",
+    "example": "Nach dem Salto landete die Turnerin sicher auf beiden Füßen."
+  },
+  {
+    "word": "säule",
+    "article": "die",
+    "plural": "Säulen",
+    "definition": "Aufrechte, meist runde Stütze, die etwa ein Dach trägt.",
+    "example": "Efeu rankt sich um eine Säule am Eingang."
+  },
+  {
+    "word": "sauna",
+    "article": "die",
+    "plural": "Saunen",
+    "definition": "Stark beheizter Raum, in dem man bewusst ins Schwitzen kommt.",
+    "example": "Nach der Sauna kühlten wir uns im See ab."
+  },
+  {
+    "word": "schaf",
+    "article": "das",
+    "plural": "Schafe",
+    "definition": "Wiederkäuendes Nutztier, das unter anderem wegen seiner Wolle gehalten wird.",
+    "example": "Ein schwarzes Schaf weidet oben auf dem Deich."
+  },
+  {
+    "word": "schal",
+    "article": "der",
+    "plural": "Schals",
+    "definition": "Langes, schmales Stück Stoff, das man um den Hals trägt.",
+    "example": "Sie wickelt den roten Schal zweimal um den Hals."
+  },
+  {
+    "word": "schar",
+    "article": "die",
+    "plural": "Scharen",
+    "definition": "Gruppe von Menschen oder Tieren, die zusammen unterwegs sind oder beieinanderstehen.",
+    "example": "Eine Schar Gänse watschelte über den Hof."
+  },
+  {
+    "word": "schub",
+    "article": "der",
+    "plural": "Schübe",
+    "definition": "Plötzliche Zunahme der Stärke oder Häufigkeit eines Vorgangs.",
+    "example": "Der warme Regen gab dem Wachstum der Pflanzen einen kräftigen Schub."
+  },
+  {
+    "word": "schuh",
+    "article": "der",
+    "plural": "Schuhe",
+    "definition": "Fußbekleidung mit einer festen Sohle.",
+    "example": "Im linken Schuh drückt ein kleiner Stein."
+  },
+  {
+    "word": "seele",
+    "article": "die",
+    "plural": "Seelen",
+    "definition": "Das innere Wesen eines Menschen mit seinen Gedanken und Gefühlen.",
+    "example": "Der Spaziergang am Meer tat meiner Seele gut."
+  },
+  {
+    "word": "segel",
+    "article": "das",
+    "plural": "Segel",
+    "definition": "Aufgespanntes Tuch, das die Kraft des Windes zum Antrieb nutzt.",
+    "example": "Als der Wind auffrischte, holte die Mannschaft das große Segel ein."
+  },
+  {
+    "word": "sehne",
+    "article": "die",
+    "plural": "Sehnen",
+    "definition": "Festes Gewebeband, das einen Muskel mit einem Knochen verbindet.",
+    "example": "Beim Sprung riss eine Sehne in ihrer Schulter."
+  },
+  {
+    "word": "seife",
+    "article": "die",
+    "plural": "Seifen",
+    "definition": "Mittel zum Waschen, das hilft, Fett und Schmutz mit Wasser zu entfernen.",
+    "example": "Die nasse Seife rutscht mir aus der Hand."
+  },
+  {
+    "word": "seite",
+    "article": "die",
+    "plural": "Seiten",
+    "definition": "Eine der beiden Flächen eines Blattes in einem Buch oder Heft.",
+    "example": "Das Rezept für den Hefezopf steht auf Seite zwölf."
+  },
+  {
+    "word": "senke",
+    "article": "die",
+    "plural": "Senken",
+    "definition": "Stelle im Gelände, die tiefer liegt als ihre Umgebung.",
+    "example": "In der Senke zwischen den Hügeln hielt sich der Nebel bis mittags."
+  },
+  {
+    "word": "sense",
+    "article": "die",
+    "plural": "Sensen",
+    "definition": "Werkzeug mit langem Stiel und gebogener Klinge zum Mähen von Hand.",
+    "example": "Das hohe Gras unter den Obstbäumen mäht er mit der Sense."
+  },
+  {
+    "word": "serie",
+    "article": "die",
+    "plural": "Serien",
+    "definition": "Folge von zusammengehörigen Sendungen oder Filmen.",
+    "example": "Die letzte Folge der Serie spielt zwanzig Jahre später."
+  },
+  {
+    "word": "silbe",
+    "article": "die",
+    "plural": "Silben",
+    "definition": "Teil eines Wortes, der beim Sprechen eine rhythmische Einheit bildet.",
+    "example": "Beim Wort Banane liegt die Betonung auf der zweiten Silbe."
+  },
+  {
+    "word": "skala",
+    "article": "die",
+    "plural": "Skalen",
+    "definition": "Reihe geordneter Markierungen zum Ablesen von Messwerten.",
+    "example": "Die Skala auf dem Messbecher reicht bis zu einem Liter."
+  },
+  {
+    "word": "snack",
+    "article": "der",
+    "plural": "Snacks",
+    "definition": "Kleine Mahlzeit für zwischendurch.",
+    "example": "Für die Zugfahrt packte ich als Snack ein paar Nüsse ein."
+  },
+  {
+    "word": "socke",
+    "article": "die",
+    "plural": "Socken",
+    "definition": "Kurzer Strumpf, der den Fuß und meist auch den Knöchel bedeckt.",
+    "example": "Die zweite Socke steckt im Bettbezug."
+  },
+  {
+    "word": "sohle",
+    "article": "die",
+    "plural": "Sohlen",
+    "definition": "Unterer Teil eines Schuhs, der beim Gehen den Boden berührt.",
+    "example": "An der Sohle meines Stiefels klebte ein Kaugummi."
+  },
+  {
+    "word": "sonde",
+    "article": "die",
+    "plural": "Sonden",
+    "definition": "Gerät, das an schwer zugänglichen Orten Messwerte erfasst.",
+    "example": "Die Sonde funkte Bilder von der Oberfläche des Planeten zur Erde."
+  },
+  {
+    "word": "sonne",
+    "article": "die",
+    "plural": "Sonnen",
+    "definition": "Stern, um den sich die Erde bewegt und von dem sie Licht und Wärme erhält.",
+    "example": "Am Horizont versinkt die Sonne hinter den Bergen."
+  },
+  {
+    "word": "sorge",
+    "article": "die",
+    "plural": "Sorgen",
+    "definition": "Beunruhigender Gedanke an eine mögliche Gefahr oder Schwierigkeit.",
+    "example": "Meine größte Sorge war, dass der letzte Bus schon weg war."
+  },
+  {
+    "word": "spatz",
+    "article": "der",
+    "plural": "Spatzen",
+    "definition": "Kleiner, meist braungrauer Singvogel, der oft in der Nähe von Menschen lebt.",
+    "example": "Ein Spatz pickte Krümel vom Nachbartisch."
+  },
+  {
+    "word": "speer",
+    "article": "der",
+    "plural": "Speere",
+    "definition": "Langer Schaft mit einer Spitze zum Werfen oder Stoßen.",
+    "example": "Die Athletin warf den Speer über sechzig Meter weit."
+  },
+  {
+    "word": "spiel",
+    "article": "das",
+    "plural": "Spiele",
+    "definition": "Tätigkeit zum Vergnügen, oft mit festen Regeln und einem Ziel.",
+    "example": "Beim ersten Spiel würfelt Oskar gleich drei Sechsen."
+  },
+  {
+    "word": "spieß",
+    "article": "der",
+    "plural": "Spieße",
+    "definition": "Spitzer Stab, auf den man etwa Fleisch oder Gemüse zum Grillen steckt.",
+    "example": "Für jeden Spieß schnitt sie drei Stücke Paprika zurecht."
+  },
+  {
+    "word": "spind",
+    "article": "der",
+    "plural": "Spinde",
+    "definition": "Schmaler, abschließbarer Schrank für Kleidung und persönliche Dinge.",
+    "example": "Im Schwimmbad ließ ich die Brille im Spind liegen."
+  },
+  {
+    "word": "spion",
+    "article": "der",
+    "plural": "Spione",
+    "definition": "Person, die heimlich Informationen für einen Auftraggeber beschafft.",
+    "example": "Im Roman gibt sich der Spion als Fotograf aus."
+  },
+  {
+    "word": "spule",
+    "article": "die",
+    "plural": "Spulen",
+    "definition": "Körper, auf den Faden, Draht oder Band gewickelt wird.",
+    "example": "Mitten in der Naht war die untere Spule der Nähmaschine leer."
+  },
+  {
+    "word": "spüle",
+    "article": "die",
+    "plural": "Spülen",
+    "definition": "Becken in der Küche zum Abwaschen von Geschirr und Lebensmitteln.",
+    "example": "In der Spüle weicht noch die verkrustete Pfanne ein."
+  },
+  {
+    "word": "staat",
+    "article": "der",
+    "plural": "Staaten",
+    "definition": "Politische Gemeinschaft mit eigenem Gebiet, eigener Bevölkerung und eigener Staatsgewalt.",
+    "example": "Der kleine Staat grenzt an drei Nachbarländer."
+  },
+  {
+    "word": "stadt",
+    "article": "die",
+    "plural": "Städte",
+    "definition": "Größere, dicht bebaute Siedlung mit vielen Einwohnern.",
+    "example": "Eine alte Straßenbahn fährt quer durch die Stadt."
+  },
+  {
+    "word": "stall",
+    "article": "der",
+    "plural": "Ställe",
+    "definition": "Gebäude oder Raum zur Unterbringung von Tieren.",
+    "example": "Vor dem Gewitter brachte die Bäuerin die Pferde in den Stall."
+  },
+  {
+    "word": "stamm",
+    "article": "der",
+    "plural": "Stämme",
+    "definition": "Kräftiger Hauptteil eines Baumes zwischen Wurzeln und Krone.",
+    "example": "Der Stamm der alten Eiche ist so dick, dass ihn drei Kinder kaum umfassen können."
+  },
+  {
+    "word": "stand",
+    "article": "der",
+    "plural": "Stände",
+    "definition": "Kleiner Verkaufsplatz auf einem Markt oder einer Veranstaltung.",
+    "example": "Am letzten Stand vor dem Brunnen gibt es frische Erdbeeren."
+  },
+  {
+    "word": "start",
+    "article": "der",
+    "plural": "Starts",
+    "definition": "Augenblick, in dem ein Rennen oder eine Fahrt beginnt.",
+    "example": "Kurz vor dem Start prüfte die Radfahrerin noch einmal die Bremsen."
+  },
+  {
+    "word": "stein",
+    "article": "der",
+    "plural": "Steine",
+    "definition": "Einzelnes Stück hartes Gestein.",
+    "example": "Ein flacher Stein hüpft dreimal über die Wasseroberfläche."
+  },
+  {
+    "word": "stern",
+    "article": "der",
+    "plural": "Sterne",
+    "definition": "Himmelskörper, der wie die Sonne selbst Licht erzeugt.",
+    "example": "In der Dämmerung wird der erste Stern sichtbar."
+  },
+  {
+    "word": "stich",
+    "article": "der",
+    "plural": "Stiche",
+    "definition": "Kleine Verletzung durch etwas Spitzes, etwa den Stachel eines Insekts.",
+    "example": "Der Stich am Knöchel juckte noch am nächsten Morgen."
+  },
+  {
+    "word": "stiel",
+    "article": "der",
+    "plural": "Stiele",
+    "definition": "Langer, schmaler Teil eines Werkzeugs, an dem man es hält und führt.",
+    "example": "Der hölzerne Stiel des Besens ist angebrochen."
+  },
+  {
+    "word": "stier",
+    "article": "der",
+    "plural": "Stiere",
+    "definition": "Ausgewachsenes männliches Rind, das nicht kastriert wurde.",
+    "example": "Der Stier scharrte mit dem Huf im trockenen Boden."
+  },
+  {
+    "word": "stift",
+    "article": "der",
+    "plural": "Stifte",
+    "definition": "Schmales Werkzeug zum Schreiben oder Zeichnen.",
+    "example": "Mit einem grünen Stift zeichnet Kim die Baumkronen."
+  },
+  {
+    "word": "stock",
+    "article": "der",
+    "plural": "Stöcke",
+    "definition": "Langer, fester Stab, der etwa beim Gehen als Stütze dient.",
+    "example": "Mit einem Stock prüfte sie die Tiefe der Pfütze."
+  },
+  {
+    "word": "stoff",
+    "article": "der",
+    "plural": "Stoffe",
+    "definition": "Flächiges Material aus Fasern oder Garn, aus dem man etwa Kleidung näht.",
+    "example": "Für die Vorhänge kaufen wir drei Meter gelben Stoff."
+  },
+  {
+    "word": "stube",
+    "article": "die",
+    "plural": "Stuben",
+    "definition": "Wohnraum, in dem man sich zum Essen oder Beisammensitzen trifft.",
+    "example": "In der Stube knisterte das Feuer im Kachelofen."
+  },
+  {
+    "word": "stück",
+    "article": "das",
+    "plural": "Stücke",
+    "definition": "Einzelner Teil eines größeren Ganzen.",
+    "example": "Vom Pflaumenkuchen bleibt genau ein Stück übrig."
+  },
+  {
+    "word": "stufe",
+    "article": "die",
+    "plural": "Stufen",
+    "definition": "Einzelner Tritt einer Treppe.",
+    "example": "Die dritte Stufe knarrt besonders laut."
+  },
+  {
+    "word": "stuhl",
+    "article": "der",
+    "plural": "Stühle",
+    "definition": "Sitzmöbel für eine Person mit einer Rückenlehne.",
+    "example": "Am Tisch ist noch ein Stuhl frei."
+  },
+  {
+    "word": "sturm",
+    "article": "der",
+    "plural": "Stürme",
+    "definition": "Sehr starker Wind, der Schäden anrichten kann.",
+    "example": "Der Sturm hat einen Ast vom Apfelbaum gerissen."
+  },
+  {
+    "word": "sturz",
+    "article": "der",
+    "plural": "Stürze",
+    "definition": "Unbeabsichtigtes Fallen zu Boden oder aus der Höhe.",
+    "example": "Beim Sturz vom Rad ging nur das Rücklicht kaputt."
+  },
+  {
+    "word": "summe",
+    "article": "die",
+    "plural": "Summen",
+    "definition": "Ergebnis einer Addition.",
+    "example": "Die Summe der Punkte auf gegenüberliegenden Seiten eines üblichen Spielwürfels beträgt sieben."
+  },
+  {
+    "word": "sumpf",
+    "article": "der",
+    "plural": "Sümpfe",
+    "definition": "Gebiet mit sehr nassem, weichem Boden und dichter Vegetation.",
+    "example": "Ein schmaler Holzsteg führt durch den Sumpf."
+  },
+  {
+    "word": "suppe",
+    "article": "die",
+    "plural": "Suppen",
+    "definition": "Flüssige Speise, oft mit Gemüse, Nudeln oder anderen Einlagen.",
+    "example": "Ein Löffel Sahne macht die Suppe besonders cremig."
+  },
+  {
+    "word": "szene",
+    "article": "die",
+    "plural": "Szenen",
+    "definition": "Abschnitt eines Films oder Theaterstücks, der eine zusammenhängende Handlung zeigt.",
+    "example": "Die erste Szene des Films spielt in einem leeren Zug."
+  },
+  {
+    "word": "tacho",
+    "article": "der",
+    "plural": "Tachos",
+    "definition": "Gerät, das die aktuelle Geschwindigkeit eines Fahrzeugs anzeigt.",
+    "example": "Ein Blick auf den Tacho verriet mir, dass ich zu schnell fuhr."
+  },
+  {
+    "word": "tafel",
+    "article": "die",
+    "plural": "Tafeln",
+    "definition": "Große Fläche zum Schreiben oder Zeichnen vor einer Gruppe.",
+    "example": "An der Tafel steht noch die Rechenaufgabe von gestern."
+  },
+  {
+    "word": "tanne",
+    "article": "die",
+    "plural": "Tannen",
+    "definition": "Immergrüner Nadelbaum mit aufrecht auf den Zweigen stehenden Zapfen.",
+    "example": "Auf der Spitze der Tanne sitzt eine Krähe."
+  },
+  {
+    "word": "tarif",
+    "article": "der",
+    "plural": "Tarife",
+    "definition": "Festgelegter Preis oder Satz für eine bestimmte Leistung.",
+    "example": "Nach acht Uhr gilt für die Taxifahrt ein höherer Tarif."
+  },
+  {
+    "word": "tasse",
+    "article": "die",
+    "plural": "Tassen",
+    "definition": "Kleines Trinkgefäß mit Henkel, meist für heiße Getränke.",
+    "example": "Neben dem Laptop steht eine halb volle Tasse Tee."
+  },
+  {
+    "word": "tatze",
+    "article": "die",
+    "plural": "Tatzen",
+    "definition": "Breite Pfote eines Tieres wie eines Bären oder einer Katze.",
+    "example": "Die Katze schob den Stift mit der Tatze vom Tisch."
+  },
+  {
+    "word": "taube",
+    "article": "die",
+    "plural": "Tauben",
+    "definition": "Vogel mit kleinem Kopf und typischem gurrendem Ruf.",
+    "example": "Eine Taube pickt Krümel vom Pflaster."
+  },
+  {
+    "word": "taufe",
+    "article": "die",
+    "plural": "Taufen",
+    "definition": "Christliche Feier, bei der ein Mensch mit Wasser in die Glaubensgemeinschaft aufgenommen wird.",
+    "example": "Zur Taufe unseres Neffen sang der Kirchenchor."
+  },
+  {
+    "word": "teich",
+    "article": "der",
+    "plural": "Teiche",
+    "definition": "Kleines, meist künstlich angelegtes stehendes Gewässer.",
+    "example": "Im Teich hinter der Schule schwimmen Kaulquappen."
+  },
+  {
+    "word": "theke",
+    "article": "die",
+    "plural": "Theken",
+    "definition": "Hoher Tisch oder Tresen, an dem Gäste bedient werden.",
+    "example": "Wir bestellten zwei Apfelschorlen an der Theke."
+  },
+  {
+    "word": "thema",
+    "article": "das",
+    "plural": "Themen",
+    "definition": "Gegenstand eines Gesprächs, Textes oder Vortrags.",
+    "example": "Das Thema ihrer Rede war die Zukunft der Dorfschule."
+  },
+  {
+    "word": "these",
+    "article": "die",
+    "plural": "Thesen",
+    "definition": "Behauptung, die zur Diskussion gestellt oder mit Argumenten begründet wird.",
+    "example": "Die Forscherin belegte ihre These mit Daten aus zehn Ländern."
+  },
+  {
+    "word": "thron",
+    "article": "der",
+    "plural": "Throne",
+    "definition": "Prunkvoller Sitz für einen König oder eine Königin.",
+    "example": "Hinter dem Thron hing ein Teppich mit dem königlichen Wappen."
+  },
+  {
+    "word": "tiger",
+    "article": "der",
+    "plural": "Tiger",
+    "definition": "Große asiatische Raubkatze mit dunklen Streifen im Fell.",
+    "example": "Der Tiger schleicht lautlos durch das hohe Gras."
+  },
+  {
+    "word": "tisch",
+    "article": "der",
+    "plural": "Tische",
+    "definition": "Möbelstück mit einer waagerechten Platte zum Essen oder Arbeiten.",
+    "example": "Wir decken den Tisch für sechs Personen."
+  },
+  {
+    "word": "titel",
+    "article": "der",
+    "plural": "Titel",
+    "definition": "Name eines Buchs, Films oder anderen Werks.",
+    "example": "Den Titel des Liedes habe ich vergessen, aber die Melodie kenne ich noch."
+  },
+  {
+    "word": "tonne",
+    "article": "die",
+    "plural": "Tonnen",
+    "definition": "Großer Behälter mit meist rundem Querschnitt, etwa für Abfall oder Regenwasser.",
+    "example": "Unter der Dachrinne steht eine Tonne für das Gießwasser."
+  },
+  {
+    "word": "trage",
+    "article": "die",
+    "plural": "Tragen",
+    "definition": "Gestell, auf dem Verletzte oder Kranke liegend transportiert werden.",
+    "example": "Die Sanitäter hoben den verletzten Spieler auf eine Trage."
+  },
+  {
+    "word": "träne",
+    "article": "die",
+    "plural": "Tränen",
+    "definition": "Tropfen aus der Flüssigkeit, die das Auge feucht hält.",
+    "example": "Vor Lachen rollt ihr eine Träne über die Wange."
+  },
+  {
+    "word": "traum",
+    "article": "der",
+    "plural": "Träume",
+    "definition": "Folge von Bildern und Erlebnissen, die man im Schlaf wahrnimmt.",
+    "example": "In meinem Traum konnte ich bis zum Mond fliegen."
+  },
+  {
+    "word": "trend",
+    "article": "der",
+    "plural": "Trends",
+    "definition": "Richtung, in die sich etwas über längere Zeit entwickelt.",
+    "example": "In unserer Stadt geht der Trend zum Fahrrad als Verkehrsmittel für den Arbeitsweg."
+  },
+  {
+    "word": "trick",
+    "article": "der",
+    "plural": "Tricks",
+    "definition": "Geschickter Kniff, mit dem sich eine Aufgabe leichter lösen lässt.",
+    "example": "Mein Vater zeigte mir einen Trick zum Öffnen festsitzender Schraubdeckel."
+  },
+  {
+    "word": "tritt",
+    "article": "der",
+    "plural": "Tritte",
+    "definition": "Kräftiger Stoß mit dem Fuß.",
+    "example": "Mit einem gezielten Tritt beförderte sie den Ball ins Tor."
+  },
+  {
+    "word": "truhe",
+    "article": "die",
+    "plural": "Truhen",
+    "definition": "Großer Kasten mit aufklappbarem Deckel zum Aufbewahren von Gegenständen.",
+    "example": "In der Truhe am Fußende des Bettes liegen die Winterdecken."
+  },
+  {
+    "word": "tulpe",
+    "article": "die",
+    "plural": "Tulpen",
+    "definition": "Frühlingsblume, die aus einer Zwiebel wächst und oft eine kelchförmige Blüte trägt.",
+    "example": "Eine rote Tulpe öffnet sich in der Morgensonne."
+  },
+  {
+    "word": "übung",
+    "article": "die",
+    "plural": "Übungen",
+    "definition": "Aufgabe, mit der man eine Fähigkeit gezielt trainiert.",
+    "example": "Die erste Übung im Schwimmkurs besteht darin, unter Wasser auszuatmen."
+  },
+  {
+    "word": "umbau",
+    "article": "der",
+    "plural": "Umbauten",
+    "definition": "Bauliche Veränderung eines bestehenden Gebäudes oder einer Anlage.",
+    "example": "Seit dem Umbau hat das Kino einen zweiten Saal."
+  },
+  {
+    "word": "umweg",
+    "article": "der",
+    "plural": "Umwege",
+    "definition": "Längerer Weg, der vom direkten Weg zum Ziel abweicht.",
+    "example": "Wegen der gesperrten Brücke mussten wir einen Umweg fahren."
+  },
+  {
+    "word": "umzug",
+    "article": "der",
+    "plural": "Umzüge",
+    "definition": "Wechsel von einer Wohnung in eine andere mit dem eigenen Hausrat.",
+    "example": "Beim Umzug passte das Sofa nicht durch die neue Wohnungstür."
+  },
+  {
+    "word": "vater",
+    "article": "der",
+    "plural": "Väter",
+    "definition": "Männlicher Elternteil eines Kindes.",
+    "example": "Mein Vater hat mir auf dem Schulhof das Radfahren beigebracht."
+  },
+  {
+    "word": "video",
+    "article": "das",
+    "plural": "Videos",
+    "definition": "Aufnahme bewegter Bilder, oft mit Ton.",
+    "example": "Im Video sieht man genau, wie der Fuchs über den Zaun springt."
+  },
+  {
+    "word": "villa",
+    "article": "die",
+    "plural": "Villen",
+    "definition": "Großes, meist freistehendes Wohnhaus mit gehobener Ausstattung.",
+    "example": "Die alte Villa am See beherbergt heute eine Musikschule."
+  },
+  {
+    "word": "visum",
+    "article": "das",
+    "plural": "Visa",
+    "definition": "Amtliche Erlaubnis zur Einreise in ein Land oder zum Aufenthalt dort.",
+    "example": "Für das Auslandssemester beantragte sie ein Visum beim Konsulat."
+  },
+  {
+    "word": "vogel",
+    "article": "der",
+    "plural": "Vögel",
+    "definition": "Tier mit Federn, Flügeln und einem Schnabel, das Eier legt.",
+    "example": "Ein kleiner Vogel trägt einen Zweig zum Nest."
+  },
+  {
+    "word": "vokal",
+    "article": "der",
+    "plural": "Vokale",
+    "definition": "Sprachlaut, bei dem die Luft ohne wesentliche Behinderung durch den Mund strömt.",
+    "example": "Im Wort Hut spricht man den Vokal lang aus."
+  },
+  {
+    "word": "waage",
+    "article": "die",
+    "plural": "Waagen",
+    "definition": "Gerät zum Bestimmen des Gewichts.",
+    "example": "Die Postangestellte stellte das Paket auf die Waage."
+  },
+  {
+    "word": "wache",
+    "article": "die",
+    "plural": "Wachen",
+    "definition": "Dienststelle, an der etwa Polizei oder Feuerwehr stationiert ist.",
+    "example": "Nach dem Einsatz kehrte das Löschfahrzeug zur Wache zurück."
+  },
+  {
+    "word": "wagen",
+    "article": "der",
+    "plural": "Wagen",
+    "definition": "Fahrzeug auf Rädern zum Transport von Menschen oder Gütern.",
+    "example": "Zwei Pferde ziehen den beladenen Wagen den Hügel hinauf."
+  },
+  {
+    "word": "walze",
+    "article": "die",
+    "plural": "Walzen",
+    "definition": "Schwerer drehbarer Zylinder zum Glätten oder Verdichten einer Fläche.",
+    "example": "Mit einer Walze drückte der Gärtner die frisch gesäte Rasenfläche an."
+  },
+  {
+    "word": "wange",
+    "article": "die",
+    "plural": "Wangen",
+    "definition": "Seitlicher Teil des Gesichts zwischen Nase und Ohr.",
+    "example": "Auf meiner Wange ist ein Abdruck vom Kopfkissen."
+  },
+  {
+    "word": "wanne",
+    "article": "die",
+    "plural": "Wannen",
+    "definition": "Großer offener Behälter, in den man etwa Wasser zum Baden füllt.",
+    "example": "Für das Baby ließ sie lauwarmes Wasser in die Wanne laufen."
+  },
+  {
+    "word": "weide",
+    "article": "die",
+    "plural": "Weiden",
+    "definition": "Grasfläche, auf der Nutztiere ihr Futter selbst abgrasen.",
+    "example": "Am Morgen trieb der Hirte die Schafe auf die Weide."
+  },
+  {
+    "word": "welle",
+    "article": "die",
+    "plural": "Wellen",
+    "definition": "Hebung und Senkung der Wasseroberfläche, die sich ausbreitet.",
+    "example": "Eine hohe Welle spült Wasser ins Boot."
+  },
+  {
+    "word": "welpe",
+    "article": "der",
+    "plural": "Welpen",
+    "definition": "Junges eines Hundes oder eines verwandten Tieres.",
+    "example": "Der Welpe schlief mit der Schnauze auf meinem Schuh ein."
+  },
+  {
+    "word": "werft",
+    "article": "die",
+    "plural": "Werften",
+    "definition": "Betrieb, in dem Schiffe gebaut oder repariert werden.",
+    "example": "Nach der Kollision musste die Fähre für zwei Wochen in die Werft."
+  },
+  {
+    "word": "wespe",
+    "article": "die",
+    "plural": "Wespen",
+    "definition": "Oft gelb und schwarz gezeichnetes Insekt mit schmaler Taille und zwei Flügelpaaren.",
+    "example": "Eine Wespe landete auf meinem Stück Pflaumenkuchen."
+  },
+  {
+    "word": "wiege",
+    "article": "die",
+    "plural": "Wiegen",
+    "definition": "Kleines Bett für Babys, das sich sanft hin und her schaukeln lässt.",
+    "example": "Die Großmutter legte das schlafende Kind in die Wiege."
+  },
+  {
+    "word": "wiese",
+    "article": "die",
+    "plural": "Wiesen",
+    "definition": "Fläche, auf der vor allem Gräser und Kräuter wachsen.",
+    "example": "Auf der Wiese hinter dem Haus blüht der Löwenzahn."
+  },
+  {
+    "word": "wippe",
+    "article": "die",
+    "plural": "Wippen",
+    "definition": "Spielgerät mit einem Balken, dessen Enden sich abwechselnd heben und senken.",
+    "example": "Auf der Wippe saß mir mein kleiner Bruder gegenüber."
+  },
+  {
+    "word": "woche",
+    "article": "die",
+    "plural": "Wochen",
+    "definition": "Zeitraum von sieben aufeinanderfolgenden Tagen.",
+    "example": "Eine Woche vor der Reise lief mein Pass ab."
+  },
+  {
+    "word": "wolke",
+    "article": "die",
+    "plural": "Wolken",
+    "definition": "Sichtbare Ansammlung winziger Wassertröpfchen oder Eiskristalle in der Luft.",
+    "example": "Die dunkle Wolke vor der Sonne zieht langsam weiter."
+  },
+  {
+    "word": "wrack",
+    "article": "das",
+    "plural": "Wracks",
+    "definition": "Stark beschädigtes oder zerstörtes Fahrzeug, besonders ein gesunkenes Schiff.",
+    "example": "Vor der Insel entdeckten Taucher das Wrack eines alten Frachters."
+  },
+  {
+    "word": "wunde",
+    "article": "die",
+    "plural": "Wunden",
+    "definition": "Verletzung, bei der Haut oder anderes Körpergewebe beschädigt ist.",
+    "example": "Die Ärztin versorgt die Wunde am Knie."
+  },
+  {
+    "word": "wüste",
+    "article": "die",
+    "plural": "Wüsten",
+    "definition": "Sehr trockenes Gebiet, in dem kaum Pflanzen wachsen.",
+    "example": "Nachts kühlt die Luft in der Wüste stark ab."
+  },
+  {
+    "word": "zacke",
+    "article": "die",
+    "plural": "Zacken",
+    "definition": "Spitz hervorstehender Teil eines gezackten Randes.",
+    "example": "Dem Papierstern fehlt eine Zacke."
+  },
+  {
+    "word": "zange",
+    "article": "die",
+    "plural": "Zangen",
+    "definition": "Werkzeug mit zwei beweglichen Backen zum Greifen, Biegen oder Schneiden.",
+    "example": "Mit der Zange zieht Tom den Nagel aus dem Holz."
+  },
+  {
+    "word": "zebra",
+    "article": "das",
+    "plural": "Zebras",
+    "definition": "Afrikanischer Verwandter des Pferdes mit schwarz-weiß gestreiftem Fell.",
+    "example": "Ein Zebra trinkt am Ufer des Wasserlochs."
+  },
+  {
+    "word": "zecke",
+    "article": "die",
+    "plural": "Zecken",
+    "definition": "Kleines Spinnentier, das sich an der Haut festsetzt und Blut saugt.",
+    "example": "Nach der Wanderung fand ich eine Zecke in meiner Kniekehle."
+  },
+  {
+    "word": "zeile",
+    "article": "die",
+    "plural": "Zeilen",
+    "definition": "Waagerechte Reihe von Schriftzeichen in einem Text.",
+    "example": "In der letzten Zeile des Briefes stand seine neue Adresse."
+  },
+  {
+    "word": "zelle",
+    "article": "die",
+    "plural": "Zellen",
+    "definition": "Kleinste lebende Baueinheit eines Organismus.",
+    "example": "Unter dem Mikroskop erkannten wir den Kern einer einzelnen Zelle."
+  },
+  {
+    "word": "zeuge",
+    "article": "der",
+    "plural": "Zeugen",
+    "definition": "Person, die ein Ereignis selbst wahrgenommen hat und darüber Auskunft geben kann.",
+    "example": "Ein Zeuge hatte sich das Kennzeichen des flüchtigen Autos gemerkt."
+  },
+  {
+    "word": "ziege",
+    "article": "die",
+    "plural": "Ziegen",
+    "definition": "Wiederkäuendes Nutztier, das gut klettern kann und oft Hörner trägt.",
+    "example": "Die Ziege streckte den Hals durch den Zaun und knabberte an meiner Jacke."
+  },
+  {
+    "word": "zitat",
+    "article": "das",
+    "plural": "Zitate",
+    "definition": "Wörtlich übernommene Äußerung oder Textstelle.",
+    "example": "Sie begann ihren Vortrag mit einem Zitat aus dem Tagebuch ihrer Großmutter."
+  },
+  {
+    "word": "zunge",
+    "article": "die",
+    "plural": "Zungen",
+    "definition": "Bewegliches Organ im Mund, das beim Schmecken, Sprechen und Schlucken hilft.",
+    "example": "Das saure Bonbon prickelt auf der Zunge."
+  },
+  {
+    "word": "zutat",
+    "article": "die",
+    "plural": "Zutaten",
+    "definition": "Einzelnes Lebensmittel, das zur Zubereitung eines Gerichts verwendet wird.",
+    "example": "Für den Kuchen fehlt uns nur noch eine Zutat, nämlich Backpulver."
+  },
+  {
+    "word": "zweig",
+    "article": "der",
+    "plural": "Zweige",
+    "definition": "Dünner, verholzter Trieb eines Baums oder Strauchs.",
+    "example": "Auf dem untersten Zweig der Tanne saß ein Rotkehlchen."
+  },
+  {
+    "word": "zwerg",
+    "article": "der",
+    "plural": "Zwerge",
+    "definition": "Kleine Menschengestalt aus Märchen und Sagen.",
+    "example": "Der Zwerg leuchtet mit seiner Laterne in den dunklen Stollen."
+  }
+]
