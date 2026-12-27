@@ -1,29 +1,59 @@
 import json
-import os
+import logging
 import sqlite3
 from contextlib import closing
-from datetime import UTC, datetime, time, timedelta
-from pathlib import Path
+from datetime import datetime, time, timedelta
 from secrets import token_urlsafe
+from ssl import SSLSocket
 from unicodedata import normalize
 from zoneinfo import ZoneInfo
 
-from dotenv import load_dotenv
 from flask import Flask, jsonify, render_template, request
 from werkzeug.exceptions import BadRequest, Conflict, RequestEntityTooLarge
 
+from woertle.config import address, configure
 from woertle.game import (
-    DATA,
     WORD,
+    connect,
     daily_puzzle,
     init_database,
     load_words,
     score,
     status,
 )
+from woertle.limits import allow
 
 BERLIN = ZoneInfo("Europe/Berlin")
 COOKIE = "woertle"
+
+
+def _diagnostic(code):
+    event = {
+        429: "rate_limited",
+        503: "database_unavailable",
+        500: "internal_error",
+    }[code]
+    route = request.url_rule.rule if request.url_rule else None
+    return json.dumps({"event": event, "route": route, "status": code})
+
+
+class _GameApp(Flask):
+    def log_exception(self, exc_info):
+        # Flask's default includes the request path and unredacted exception.
+        self.logger.error(_diagnostic(500))
+
+
+def _client(config):
+    peer = address(request.remote_addr)
+    # Gunicorn may already have rewritten wsgi.url_scheme for loopback peers.
+    sock = request.environ.get("gunicorn.socket")
+    secure = isinstance(sock, SSLSocket) if sock is not None else request.is_secure
+    if peer and peer == config["TRUSTED_PROXY"]:
+        peer = address(request.headers.get("X-Forwarded-For")) or peer
+        proto = request.headers.get("X-Forwarded-Proto")
+        if proto in ("http", "https"):
+            secure = proto == "https"
+    return peer or "unknown", secure or config["SECURE_COOKIE"]
 
 
 def _guess(payload, day, rows, target, words):
@@ -52,26 +82,51 @@ def _guess(payload, day, rows, target, words):
     return word
 
 
+def _board(now, number, entry, rows, *, new_player=None, secure=False):
+    today = now.date()
+    reset = datetime.combine(today + timedelta(days=1), time.min, BERLIN)
+    state = status(rows, entry["word"])
+    board = {
+        "date": today.isoformat(),
+        "number": number,
+        "resetAt": reset.isoformat(),
+        "serverTime": now.isoformat(),
+        "rows": rows,
+        "status": state,
+    }
+    if state != "playing":
+        board["entry"] = entry
+    response = jsonify(board)
+    if new_player:
+        response.set_cookie(
+            COOKIE,
+            new_player,
+            expires=reset,
+            httponly=True,
+            secure=secure,
+            samesite="Lax",
+        )
+    return response
+
+
 def create_app(config=None) -> Flask:
-    load_dotenv()
-    app = Flask(__name__)
-    app.config.from_mapping(
-        DATABASE=os.getenv("DATABASE", "data/words.db"),
-        WORD_LIST_PATH=os.getenv("WORD_LIST_PATH"),
-        ANSWERS_PATH=DATA / "answers.json",
-        CLOCK=lambda: datetime.now(UTC),
-        MAX_CONTENT_LENGTH=2048,
-    )
-    if config:
-        app.config.update(config)
-    database = Path(app.config["DATABASE"])
+    app = _GameApp(__name__)
+    configure(app.config, config)
+    database = app.config["DATABASE"]
     entries, words = load_words(
         app.config["ANSWERS_PATH"], app.config["WORD_LIST_PATH"]
     )
-    init_database(database)
+    try:
+        init_database(database)
+    except (OSError, sqlite3.Error, ValueError):
+        raise ValueError("DATABASE could not be initialized") from None
 
     @app.after_request
     def security_headers(response):
+        code = response.status_code
+        if code in (429, 503):
+            level = logging.ERROR if code == 503 else logging.WARNING
+            app.logger.log(level, _diagnostic(code))
         response.headers["Content-Security-Policy"] = (
             "default-src 'self'; script-src 'self'; style-src 'self'; "
             "manifest-src 'self'; worker-src 'self'; object-src 'none'; "
@@ -84,14 +139,13 @@ def create_app(config=None) -> Flask:
             response.cache_control.no_store = True
         return response
 
-    @app.errorhandler(RequestEntityTooLarge)
-    def too_large(error):
-        return {"error": "Die Anfrage ist zu groß."}, 413
-
     @app.errorhandler(sqlite3.Error)
     def unavailable(error):
-        app.logger.exception("Datenbankfehler")
-        return {"error": "Das Spiel ist gerade nicht verfügbar."}, 503
+        return (
+            {"error": "Das Spiel ist gerade nicht verfügbar."},
+            503,
+            {"Retry-After": "1"},
+        )
 
     @app.get("/")
     def index():
@@ -103,7 +157,7 @@ def create_app(config=None) -> Flask:
 
     @app.get("/health")
     def health():
-        with closing(sqlite3.connect(database)) as db:
+        with closing(connect(database)) as db:
             db.execute("SELECT day FROM daily LIMIT 1").fetchone()
         return {"status": "ok"}
 
@@ -111,10 +165,34 @@ def create_app(config=None) -> Flask:
     @app.post("/guess")
     def game():
         submitting = request.method == "POST"
-        payload = request.get_json(silent=True) if submitting else None
+        oversized = False
+        if submitting:
+            # Do not let a slow upload hold the database lock. Count rejected bodies too.
+            try:
+                payload = request.get_json(silent=True)
+            except RequestEntityTooLarge:
+                oversized = True
+            except RecursionError:
+                payload = None
+
         player = request.cookies.get(COOKIE)
-        with closing(sqlite3.connect(database)) as db, db:
-            # Read the clock and the player's turn only after acquiring the write lock.
+        with closing(connect(database)) as db, db:
+            if player and not submitting:
+                # One snapshot: never combine a new puzzle with yesterday's guesses.
+                now = app.config["CLOCK"]().astimezone(BERLIN)
+                snapshot = db.execute(
+                    """
+                    SELECT number, entry, rows FROM daily JOIN players ON id = ?
+                    WHERE day = ?
+                    """,
+                    (player, now.date().isoformat()),
+                ).fetchone()
+                if snapshot:
+                    number, entry, rows = snapshot
+                    return _board(now, number, json.loads(entry), json.loads(rows))
+
+            client, secure = _client(app.config)
+            # Recheck the day and the player's turn after acquiring the write lock.
             db.execute("BEGIN IMMEDIATE")
             now = app.config["CLOCK"]().astimezone(BERLIN)
             today = now.date()
@@ -124,7 +202,19 @@ def create_app(config=None) -> Flask:
                 "SELECT rows FROM players WHERE id = ?", (player,)
             ).fetchone()
             rows = json.loads(saved[0]) if saved else None
+            if submitting or not saved:
+                action = "guess" if submitting else "board"
+                limit = app.config["GUESS_LIMIT" if submitting else "BOARD_LIMIT"]
+                minute = int(now.timestamp()) // 60
+                if not allow(db, client, action, minute, limit):
+                    return (
+                        {"error": "Zu viele Anfragen. Bitte warte einen Moment."},
+                        429,
+                        {"Retry-After": str(60 - now.second)},
+                    )
             if submitting:
+                if oversized:
+                    return {"error": "Die Anfrage ist zu groß."}, 413
                 try:
                     word = _guess(payload, today.isoformat(), rows, target, words)
                 except (BadRequest, Conflict) as error:
@@ -139,29 +229,14 @@ def create_app(config=None) -> Flask:
                 rows = []
                 db.execute("INSERT INTO players (id, rows) VALUES (?, '[]')", (player,))
 
-        reset = datetime.combine(today + timedelta(days=1), time.min, BERLIN)
-        state = status(rows, target)
-        board = {
-            "date": today.isoformat(),
-            "number": number,
-            "resetAt": reset.isoformat(),
-            "serverTime": now.isoformat(),
-            "rows": rows,
-            "status": state,
-        }
-        if state != "playing":
-            board["entry"] = entry
-        response = jsonify(board)
-        if not saved:
-            response.set_cookie(
-                COOKIE,
-                player,
-                expires=reset,
-                httponly=True,
-                secure=request.is_secure,
-                samesite="Lax",
-            )
-        return response
+        return _board(
+            now,
+            number,
+            entry,
+            rows,
+            new_player=None if saved else player,
+            secure=secure,
+        )
 
     return app
 

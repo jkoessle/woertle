@@ -1,5 +1,5 @@
 // Never cache a player's board or queue guesses across the daily reset.
-const cacheName = 'woertle-offline-v1';
+const cacheName = 'woertle-offline-v2';
 const offline = '/static/offline.html';
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(cacheName).then(cache => cache.add(offline)));

@@ -3,7 +3,7 @@ import {shareText, summarize, typeLetter} from './stats.js';
 const $ = id => document.getElementById(id);
 const root = document.documentElement;
 const uppercase = word => word.replaceAll('ß', 'ẞ').toUpperCase();
-const labels = {correct: 'richtig', present: 'anderer Platz', absent: 'nicht enthalten'};
+const labels = {correct: 'richtig', present: 'anderer Platz', absent: 'nicht enthalten oder schon vergeben'};
 const priority = ['absent', 'present', 'correct'];
 const dateFormat = new Intl.DateTimeFormat('de-DE', {weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC'});
 const systemTheme = matchMedia('(prefers-color-scheme: dark)');
@@ -98,6 +98,22 @@ for (const letters of ['qwertzuiopü', 'asdfghjklöä', ['Enter', ...'yxcvbnmß'
 function message(text, error = false) {
   $('message').textContent = text;
   $('message').classList.toggle('error', error);
+}
+
+function offerRetry(text, seconds = 0) {
+  retry = true;
+  refreshPending = false;
+  message(text, true);
+  $('keyboard').inert = true;
+  const button = $('retry');
+  button.hidden = false;
+  button.disabled = seconds > 0;
+  if (button.disabled) {
+    setTimeout(() => {
+      button.disabled = false;
+      message(`${text} Du kannst es jetzt erneut versuchen.`, true);
+    }, seconds * 1000);
+  }
 }
 
 function drawDraft(pop = false) {
@@ -232,7 +248,7 @@ $('share').addEventListener('click', async () => {
 });
 
 function handleKey(key) {
-  if (submitting || retry || game?.status !== 'playing') return;
+  if (submitting || $('keyboard').inert || game?.status !== 'playing') return;
   if (key === 'Enter') {
     if (busy) return message('Spielstand wird aktualisiert …');
     if (draft.length < 5) return message('Noch nicht genug Buchstaben.', true);
@@ -270,11 +286,16 @@ async function fetchBoard(guess) {
   // Serialize cookie issuance when multiple tabs open for the first time.
   const response = !guess && navigator.locks
     ? await navigator.locks.request('woertle:session', send) : await send();
-  if (response.status >= 500) throw new Error('Server unavailable');
-  return {status: response.status, data: await response.json()};
+  const {status} = response;
+  if (status === 429 || status >= 500) {
+    return {status, delay: Number(response.headers.get('Retry-After'))};
+  }
+  return {status, data: await response.json()};
 }
 
 async function requestGame(guess) {
+  // Focus, connectivity, other tabs and the reset clock share one retry gate.
+  if ($('retry').disabled) return;
   if (busy) {
     if (!guess) refreshPending = true;
     return;
@@ -293,18 +314,24 @@ async function requestGame(guess) {
         response = await fetchBoard();
       }
     } catch {
-      retry = true;
-      message('Keine Verbindung zum Spiel.', true);
-      $('retry').hidden = false;
-      return;
+      return offerRetry('Keine Verbindung zum Spiel.');
     }
-    const {status, data} = response;
-    if (status !== 200) return message(data.error, true);
+    const {status, data, delay} = response;
+    if (status === 429) return offerRetry('Zu viele Anfragen.', delay);
+    if (status >= 500) return offerRetry('Das Spiel ist gerade nicht verfügbar.', delay);
+    if (status !== 200) {
+      if (guess && !conflict) return message(data.error, true);
+      return offerRetry(data.error);
+    }
+    $('keyboard').inert = false;
     clockOffset = Date.parse(data.serverTime) - Date.now();
     const newDay = game && game.date !== data.date;
     const changed = !game || newDay || data.rows.length !== game.rows.length;
     const advanced = game && !newDay && data.rows.length > game.rows.length;
-    if (newDay) $('result').close();
+    if (newDay) {
+      $('result').close();
+      $('feedback').textContent = '';
+    }
     if (newDay || (advanced && data.rows.some(row => row.guess === draft))) draft = '';
     game = data;
     recordResult();
@@ -324,7 +351,10 @@ async function requestGame(guess) {
       fillResult();
       if (changed) {
         if (accepted) await Promise.all(rows[game.rows.length - 1].getAnimations({subtree: true}).map(a => a.finished.catch(() => {})));
-        if (!document.querySelector('dialog[open]')) showDialog('result');
+        if (!document.querySelector('dialog[open]')) {
+          $('show-result').focus({preventScroll: true});
+          showDialog('result');
+        }
       }
     } else {
       message(newDay ? 'Ein neues Rätsel ist da!' : !game.rows.length ? 'Fünf Buchstaben. Sechs Versuche.' : `Versuch ${game.rows.length + 1} von 6`);

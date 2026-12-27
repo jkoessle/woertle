@@ -10,20 +10,41 @@ from unicodedata import normalize
 
 DATA = Path(__file__).with_name("data")
 WORD = re.compile("[a-zäöüß]{5}")
+FIELDS = {"word", "article", "plural", "definition", "example"}
 
 
 def load_words(answers_path, extra_path=None):
-    with open(answers_path, encoding="utf-8") as source:
-        entries = {item["word"]: item for item in json.load(source)}
+    try:
+        with open(answers_path, encoding="utf-8") as source:
+            catalog = json.load(source)
+    except (OSError, ValueError, RecursionError):
+        raise ValueError("ANSWERS_PATH must contain readable UTF-8 JSON") from None
+    if not isinstance(catalog, list) or not catalog:
+        raise ValueError("ANSWERS_PATH must contain a nonempty array")
+    entries = {}
+    for index, item in enumerate(catalog, 1):
+        if (
+            not isinstance(item, dict)
+            or item.keys() != FIELDS
+            or not all(isinstance(v, str) and v.strip() for v in item.values())
+            or not WORD.fullmatch(item["word"])
+            or item["article"] not in ("der", "die", "das")
+            or item["word"] in entries
+        ):
+            raise ValueError(f"ANSWERS_PATH has an invalid or duplicate entry #{index}")
+        entries[item["word"]] = item
     guesses = set(entries)
     with (DATA / "guesses.csv").open(encoding="utf-8") as source:
         guesses.update(line.strip() for line in source)
     if extra_path:
-        with open(extra_path, encoding="utf-8") as source:
-            for line in source:
-                word = normalize("NFC", line.strip()).lower()
-                if WORD.fullmatch(word):
-                    guesses.add(word)
+        try:
+            with open(extra_path, encoding="utf-8") as source:
+                for line in source:
+                    word = normalize("NFC", line.strip()).lower()
+                    if WORD.fullmatch(word):
+                        guesses.add(word)
+        except (OSError, ValueError):
+            raise ValueError("WORD_LIST_PATH must be a readable UTF-8 file") from None
     return entries, guesses
 
 
@@ -41,9 +62,15 @@ def score(target: str, guess: str) -> list[str]:
     return feedback
 
 
+def connect(path: Path):
+    return sqlite3.connect(path, timeout=1)
+
+
 def init_database(path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    with closing(sqlite3.connect(path)) as db:
+    with closing(connect(path)) as db:
+        if db.execute("PRAGMA journal_mode = WAL").fetchone() != ("wal",):
+            raise ValueError("DATABASE requires write-ahead logging")
         db.executescript("""
             CREATE TABLE IF NOT EXISTS daily (
                 day TEXT PRIMARY KEY,
@@ -55,6 +82,16 @@ def init_database(path: Path) -> None:
                 id TEXT PRIMARY KEY,
                 rows TEXT NOT NULL
             );
+            CREATE TABLE IF NOT EXISTS limit_key (
+                minute INTEGER PRIMARY KEY,
+                key BLOB NOT NULL
+            );
+            CREATE TABLE IF NOT EXISTS limits (
+                digest BLOB NOT NULL,
+                action TEXT NOT NULL,
+                attempts INTEGER NOT NULL,
+                PRIMARY KEY (digest, action)
+            ) WITHOUT ROWID;
         """)
 
 
