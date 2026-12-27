@@ -5,7 +5,7 @@ export function row(page, attempt) {
 }
 
 export async function waitForInput(page) {
-  await expect(page.getByRole('region', { name: 'Bildschirmtastatur' })).toBeVisible();
+  await expect(page.locator('#keyboard:not([inert])')).toBeVisible();
 }
 
 export async function openGame(page) {
