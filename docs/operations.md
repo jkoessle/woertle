@@ -21,13 +21,15 @@ from pathlib import Path
 
 source = Path(os.environ['DATABASE']).resolve(strict=True)
 folder = Path(os.environ['SNAPSHOT'])
-assert folder.is_absolute() and folder.is_dir()
+if not folder.is_absolute() or not folder.is_dir():
+    raise SystemExit('Expected an absolute path to an existing directory')
 target = folder / 'words.db'
 target.touch(exist_ok=False)
 with closing(sqlite3.connect(source.as_uri() + '?mode=ro', uri=True)) as live, \
      closing(sqlite3.connect(target)) as backup:
     live.backup(backup, pages=256)
-    assert backup.execute('PRAGMA integrity_check').fetchone() == ('ok',)
+    if backup.execute('PRAGMA integrity_check').fetchall() != [('ok',)]:
+        raise SystemExit('Snapshot failed integrity check')
 print('Verified snapshot:', target)
 PY
 ```
@@ -43,23 +45,25 @@ export RESTORE="$(mktemp -d)"
 python3 - <<'PY'
 import os, sqlite3
 from contextlib import closing
+from itertools import zip_longest
 from pathlib import Path
 
 source = (Path(os.environ['SNAPSHOT']) / 'words.db').resolve(strict=True)
 folder = Path(os.environ['RESTORE'])
-assert folder.is_absolute() and folder.is_dir()
+if not folder.is_absolute() or not folder.is_dir():
+    raise SystemExit('Expected an absolute path to an existing directory')
 target = folder / 'words.db'
 target.touch(exist_ok=False)
 with closing(sqlite3.connect(source.as_uri() + '?mode=ro', uri=True)) as backup, \
      closing(sqlite3.connect(target)) as restored:
     backup.backup(restored)
-    assert restored.execute('PRAGMA integrity_check').fetchone() == ('ok',)
+    if restored.execute('PRAGMA integrity_check').fetchall() != [('ok',)]:
+        raise SystemExit('Restored database failed integrity check')
     for query in ('SELECT day, number, entry, deck FROM daily ORDER BY day',
                   'SELECT id, rows FROM players ORDER BY id'):
         left, right = backup.execute(query), restored.execute(query)
-        for row in left:
-            assert row == right.fetchone()
-        assert right.fetchone() is None
+        if any(a != b for a, b in zip_longest(left, right)):
+            raise SystemExit('Restored game does not match the snapshot')
 print('Verified restore:', target)
 PY
 ```
@@ -82,7 +86,7 @@ A same-day snapshot preserves its saved word but loses subsequent turns and new 
 
 ## Release and rollback
 
-1. Use `[project].version` in [pyproject.toml](../pyproject.toml) as the release version, not the browser tooling manifest. For a release, update it and the README badge together. Use a patch for fixes, a minor version for new compatible features and flag breaking changes explicitly.
+1. Use `[project].version` in [pyproject.toml](../pyproject.toml) as the release version, not the browser tooling manifest. Update it and the README badge, run `uv lock` and include the updated `uv.lock` in the release commit. Use a patch for fixes, a minor version for new compatible features and flag breaking changes explicitly.
 2. Run the [contribution checks](../CONTRIBUTING.md) on the candidate. Confirm CI, Chromium and accessibility results, the container health check and persistence across a restart. Rehearse restore and compatibility with the previous release on disposable data before tagging.
 3. Read the version from the candidate commit and check that `v<version>` is unused:
 

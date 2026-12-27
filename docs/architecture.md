@@ -6,7 +6,7 @@
 
 `woertle.app:create_app(config=None)` builds one application. It reads [settings](configuration.md), applies explicit configuration overrides, loads the [catalogs](wordlists.md) and initializes SQLite. Tests can pass a temporary database, an `ANSWERS_PATH` and a `CLOCK` callable returning an aware datetime. The clock and answer overrides are Python configuration, not public query parameters.
 
-All workers need the same catalogs, time and writable local database directory. SQLite’s write-ahead log (WAL) lets readers see committed snapshots while a writer works. A separate volume per worker would create different puzzles and independent limits. Do not share a WAL database across hosts via a network filesystem.
+All workers need the same catalogs, time and writable local database directory. SQLite’s write-ahead log (WAL) lets readers see committed snapshots while a writer works. Use Gunicorn’s `--preload` as in the Docker image: one process enables WAL and closes the initialization connection before workers fork. Restart the master process as well as workers after catalog or configuration changes. A separate volume per worker would create different puzzles and independent limits. Do not share a WAL database across hosts via a network filesystem.
 
 ## One Berlin day
 

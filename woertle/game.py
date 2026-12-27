@@ -69,8 +69,9 @@ def connect(path: Path):
 def init_database(path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with closing(connect(path)) as db:
+        if db.execute("PRAGMA journal_mode = WAL").fetchone() != ("wal",):
+            raise ValueError("DATABASE requires write-ahead logging")
         db.executescript("""
-            PRAGMA journal_mode = WAL;
             CREATE TABLE IF NOT EXISTS daily (
                 day TEXT PRIMARY KEY,
                 number INTEGER NOT NULL,

@@ -16,4 +16,5 @@ VOLUME ["/app/data"]
 EXPOSE 8080
 HEALTHCHECK --interval=30s --timeout=5s --start-period=5s \
     CMD ["python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8080/health', timeout=3).close()"]
-CMD ["gunicorn", "--no-control-socket", "--forwarded-allow-ips", "", "--workers", "2", "--bind", "0.0.0.0:8080", "woertle.app:create_app()"]
+# Initialize SQLite and enable WAL once, before the workers start.
+CMD ["gunicorn", "--preload", "--no-control-socket", "--forwarded-allow-ips", "", "--workers", "2", "--bind", "0.0.0.0:8080", "woertle.app:create_app()"]
