@@ -21,3 +21,49 @@ jobs:
       - run: uv run --locked ruff format --check .
       - run: uv run --locked python -m unittest discover -s tests
       - run: node --test tests/*.test.mjs
+
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.14.0"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
+
+  container:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build --tag woertle:ci .
+      - name: Check health and recover a saved turn in a fresh container
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=http://127.0.0.1:8080
+          cookies="$RUNNER_TEMP/woertle.cookies"
+          docker volume create woertle-ci
+          trap 'docker rm -f woertle-ci; docker volume rm woertle-ci' EXIT
+
+          start() {
+            docker run --detach --name woertle-ci --publish 127.0.0.1:8080:8080 \
+              --volume woertle-ci:/app/data woertle:ci
+            # Docker may reset the connection while Gunicorn is still starting.
+            curl -fsS --retry 10 --retry-all-errors --retry-delay 1 --max-time 3 \
+              "$base/health" | jq -e '.status == "ok"'
+          }
+
+          start
+          guess=$(curl -fsS -c "$cookies" "$base/api/game" | jq -c '{date, turn: 0, guess: "allee"}')
+          curl -fsS -b "$cookies" --json "$guess" "$base/guess" | jq -e '[.rows[].guess] == ["allee"]'
+          docker stop woertle-ci
+          docker rm woertle-ci
+
+          start
+          curl -fsS -b "$cookies" "$base/api/game" | jq -e '[.rows[].guess] == ["allee"]'
