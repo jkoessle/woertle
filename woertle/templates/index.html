@@ -8,7 +8,16 @@
   <meta name="theme-color" content="#ffffff">
   <meta property="og:title" content="wörtle – Das tägliche Worträtsel">
   <meta property="og:description" content="Findest du das deutsche Wort des Tages in sechs Versuchen?">
-  <link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  {% if config.PUBLIC_ORIGIN %}
+  <meta property="og:url" content="{{ config.PUBLIC_ORIGIN }}/">
+  <meta property="og:image" content="{{ config.PUBLIC_ORIGIN }}/static/social.png">
+  <meta property="og:image:alt" content="wörtle – Das tägliche deutsche Worträtsel. Fünf Buchstaben, sechs Versuche.">
+  <meta name="twitter:card" content="summary_large_image">
+  {% endif %}
+  <link rel="icon" href="/static/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="icon" href="/static/icon.svg" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" href="/static/icon-192.png">
   <link rel="manifest" href="/static/manifest.webmanifest">
   <link rel="preload" href="/static/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
@@ -50,7 +59,7 @@
     <section id="board" aria-label="Spielfeld, sechs Versuche mit je fünf Buchstaben"></section>
     <span id="feedback" class="sr-only" role="status" aria-atomic="true"></span>
     <div class="notice"><span id="message" role="status">Rätsel wird geladen …</span><button id="retry" hidden>Erneut versuchen</button></div>
-    <section id="keyboard" aria-label="Bildschirmtastatur" lang="de"></section>
+    <section id="keyboard" aria-label="Bildschirmtastatur" lang="de" inert></section>
     <button class="primary" id="show-result" data-open="result" hidden>Ergebnis ansehen</button>
     <noscript>Zum Spielen brauchst du JavaScript.</noscript>
   </main>
@@ -58,7 +67,7 @@
     {{ close_button() }}
     <h2 id="guide-title">So geht’s</h2>
     <p>Finde das Wort des Tages in <b>sechs Versuchen</b>. Tippe ein deutsches Wort mit fünf Buchstaben und bestätige mit der Eingabetaste {{ icon('return') }}.</p>
-    <div class="example" aria-label="Beispiel: W richtig, O enthalten, L, K und E nicht enthalten">
+    <div class="example" role="img" aria-label="Beispiel: W richtig, O enthalten, L, K und E nicht enthalten">
       <span class="tile correct">W</span><span class="tile present">O</span><span class="tile absent">L</span><span class="tile absent">K</span><span class="tile absent">E</span>
     </div>
     <ul class="rules">
@@ -78,7 +87,12 @@
     <label>Darstellung<select id="theme"><option value="system">System</option><option value="light">Hell</option><option value="dark">Dunkel</option></select></label>
     <label>Mehr Kontrast &amp; Symbole<input id="contrast" type="checkbox" role="switch"></label>
     <label>Bewegung reduzieren<input id="motion" type="checkbox" role="switch"></label>
-    <p class="muted">Ein anonymes Cookie verbindet diesen Browser mit deinen heutigen Versuchen. Frühere Versuche werden beim Tageswechsel auf dem Server bereinigt. Statistik und Einstellungen bleiben auf diesem Gerät.</p>
+    <details>
+      <summary>Datenschutz</summary>
+      <p>Wörtle braucht kein Konto. Ein Cookie mit einer zufälligen Kennung verbindet diesen Browser mit deinen heutigen Versuchen. Es läuft um Mitternacht Berliner Zeit ab. Beim ersten Spielaufruf danach löscht der Server die bisherigen Spielstände.</p>
+      <p>Zum Schutz vor zu vielen Anfragen zählt Wörtle neue Spiele und Rateversuche pro IP-Adresse. In der Spieldatenbank steht dafür ein mit einem wechselnden Schlüssel berechneter Wert, nicht die IP-Adresse. Beim nächsten gezählten Zugriff nach dem Minutenwechsel werden die alten Zähler und der Schlüssel gelöscht.</p>
+      <p>Statistik und Einstellungen bleiben in diesem Browser. Löschst du die Websitedaten, verlierst du sie und den Zugriff auf dein heutiges Spiel.</p>
+    </details>
   </dialog>
   <dialog id="statistics" aria-labelledby="stats-title">
     {{ close_button() }}

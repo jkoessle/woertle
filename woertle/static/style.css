@@ -112,7 +112,9 @@ main {
 .current .tile:is(:not(:empty), .next-letter) { border-color: var(--accent); }
 .notice { min-height: clamp(40px, 6svh, 62px); gap: 8px; font-size: 14px; color: var(--muted); text-align: center; }
 #message.error { color: var(--error); font-weight: 700; }
-#retry { text-decoration: underline; color: var(--accent); }
+#retry { min-height: 36px; text-decoration: underline; color: var(--accent); }
+#retry:disabled { text-decoration: none; color: var(--muted); }
+#keyboard[inert] { opacity: .55; }
 #keyboard { width: min(100%, 566px); display: grid; gap: var(--gap); margin-bottom: auto; }
 .key-row { gap: clamp(3px, .9vw, 6px); }
 .key {
@@ -204,7 +206,8 @@ article { background: var(--tint); padding: 18px; text-align: left; border-radiu
 }
 @media (max-height: 650px) {
   :root { --head: 50px; --gap: 4px; --key-height: 39px; }
-  .edition, .notice { height: 34px; min-height: 34px; }
+  .edition { height: 34px; }
+  .notice { min-height: 34px; }
   #board { --cell: clamp(34px, min(14vw, (100svh - 290px) / 6), 54px); }
 }
 @media (orientation: landscape) and (max-height: 500px) and (min-width: 560px) {
@@ -235,7 +238,7 @@ article { background: var(--tint); padding: 18px; text-align: left; border-radiu
   :root:not([data-motion]) .reveal .tile:nth-child(4) { animation-delay: .225s; }
   :root:not([data-motion]) .reveal .tile:nth-child(5) { animation-delay: .3s; }
 }
-@keyframes rise { from { opacity: 0; transform: translateY(12px); } }
+@keyframes rise { from { transform: translateY(12px); } }
 @keyframes pop { 50% { transform: scale(1.09); } }
 @keyframes flip {
   0%, 49% { color: var(--ink); background: var(--tile); border-color: var(--accent); }
