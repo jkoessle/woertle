@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { openGame, row, submit } from './play.mjs';
+import { openGame, row, submit, waitForInput } from './play.mjs';
 
 // Keep network fault injection independent of the navigation service worker.
 test.use({ serviceWorkers: 'block' });
@@ -24,6 +24,7 @@ async function retryBoard(page) {
   const board = await response;
   expect(board.request().method()).toBe('GET');
   expect(board.status()).toBe(200);
+  await waitForInput(page);
   await expect(page.locator('#retry')).toBeHidden();
   await expect(row(page, 1)).toHaveAccessibleName(/^Versuch 1/);
 }
@@ -83,9 +84,8 @@ test('when the POST never reached the server, coming online keeps the editable d
   await page.route('**/guess', route => route.abort('internetdisconnected'), { times: 1 });
   await submit(page, 'allee');
   await expect(page.locator('#retry')).toBeVisible();
-  const refreshed = page.waitForResponse('**/api/game');
   await page.evaluate(() => window.dispatchEvent(new Event('online')));
-  await refreshed;
+  await waitForInput(page);
   await expect(page.locator('#retry')).toBeHidden();
   await page.keyboard.press('Backspace');
   await expect(row(page, 1)).toHaveText('ALLE');

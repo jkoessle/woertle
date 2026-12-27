@@ -60,10 +60,22 @@ jobs:
           }
 
           start
-          guess=$(curl -fsS -c "$cookies" "$base/api/game" | jq -c '{date, turn: 0, guess: "allee"}')
-          curl -fsS -b "$cookies" --json "$guess" "$base/guess" | jq -e '[.rows[].guess] == ["allee"]'
-          docker stop woertle-ci
-          docker rm woertle-ci
-
-          start
-          curl -fsS -b "$cookies" "$base/api/game" | jq -e '[.rows[].guess] == ["allee"]'
+          for attempt in 1 2; do
+            board=$(curl -fsS -c "$cookies" "$base/api/game")
+            guess=$(jq -c '{date, turn: 0, guess: "allee"}' <<< "$board")
+            status=$(curl -sS -b "$cookies" --json "$guess" -o /dev/null -w '%{http_code}' "$base/guess")
+            [[ "$status" == 200 || "$status" == 409 ]]
+            docker stop woertle-ci
+            docker rm woertle-ci
+            start
+            resumed=$(curl -fsS -b "$cookies" "$base/api/game")
+            # Berlin midnight legitimately expires the board, even during a restart.
+            day=$(jq -er .date <<< "$board")
+            resumed_day=$(jq -er .date <<< "$resumed")
+            if [[ "$attempt" == 1 && "$day" != "$resumed_day" ]]; then
+              continue
+            fi
+            [[ "$status" == 200 && "$day" == "$resumed_day" ]]
+            jq -e '[.rows[].guess] == ["allee"]' <<< "$resumed"
+            break
+          done
